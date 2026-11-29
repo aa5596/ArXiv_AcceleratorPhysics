@@ -1,10 +1,10 @@
 {
-  "total_papers": 15664,
-  "total_days": 312,
-  "average_papers_per_day": 50.205128205128204,
+  "total_papers": 15714,
+  "total_days": 313,
+  "average_papers_per_day": 50.20447284345048,
   "most_common_category": [
     "未分类",
-    12658
+    12708
   ],
-  "last_updated": "2026-11-28"
+  "last_updated": "2026-11-29"
 }
