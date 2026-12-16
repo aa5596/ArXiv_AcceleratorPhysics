@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2612.23607v1",
+  "url": "https://arxiv.org/abs/2612.23607v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.23607v1.pdf",
+  "title": "Study on the evolution of safety factor and kink modes in tokamak sawtooth discharges under ohmic heating conditions",
+  "abstract": "Sawtooth discharge is an important discharge mode in tokamak experiments. Based on ohmic discharge experiments in the HL-2A tokamak and employing the MHD equilibrium code EFIT and stability code GATO, this study investigates the evolution of kink modes in toakamk sawtooth discharges by simulating and scanning the magnetohydrodynamic (MHD) equilibrium and stability at different axial safety factor (q_0) and poloidal beta (\\b{eta}_\"p\" ). The results indicate that during the sawtooth quiescent phase, the q_0 of circular cross-section plasma typically ranges between 0.6 and 0.8, while the q_0 of divertor plasma is slightly less than 1, and it relaxes to slightly above 1 when the sawtooth wave collapses. When q_0<1, an m=1/n=1 internal kink mode appears in the plasma. If \\b{eta}_\"p\" >0.3, the mode becomes unstable. As \\b{eta}_p increases, the instability continues to develop, and at higher \\b{eta}_\"p\" , the growth of kink instability leads to internal disruptions, triggering sawtooth collapse. Sawtooth discharges are in a dynamic process where the plasma oscillates between unstable (when q_0<1) and stable (when q_0>1) states during each sawtooth cycle. As long as the operational \\b{eta} limit is not beyond, internal disruptions caused by kink instability do not lead to major disruptions. Whether the plasma disrupts or not depends on whether the kink mode continues to develop, so the operational \\b{eta} limit is determined on the base of the kink mode \\b{eta} limit when q_0~>1. We explained the internal disruptions and sawtooth collapses from the perspective of evolution of kink modes according to experimental and simulation results.",
+  "authors": [
+    "Yong Shen",
+    "Jiaqi Dong",
+    "Hongda He",
+    "Zhongbing Shi",
+    "Ruirui Ma",
+    "Jia Li",
+    "Mingkun Han",
+    "Wei Deng"
+  ],
+  "published": "2026-12-15T02:40:44Z",
+  "updated": "2026-12-15T02:40:44Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph",
+  "doi": "10.7498/aps.75.20260339"
+}

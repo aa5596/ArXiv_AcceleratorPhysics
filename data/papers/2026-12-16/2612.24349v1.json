@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2612.24349v1",
+  "url": "https://arxiv.org/abs/2612.24349v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.24349v1.pdf",
+  "title": "Performance of a monolithic stitched sensor with timing: the ALICE ITS3 MOST",
+  "abstract": "In 2028, the ALICE experiment will install ITS3, an upgrade of its Inner Tracking System that replaces the three innermost layers with wafer-scale stitched sensors bent around the beam pipe, while the four outer layers remain unchanged. Two prototypes developed towards these detectors, the MOnolithic Stitched Sensor (MOSS) and MOnolithic Stitched Sensor with Timing (MOST), allow the study of yield dependence on circuit density, power supply segmentation, stitching for power and data transmission, performance dependence on reverse bias, charge collection, threshold uniformity, and wafer-scale data transmission.   The MOST is a sensor of 259 mm by 2.5 mm featuring more than 900000 pixels of 18 $μ$m x 18 $μ$m. Its pixel circuitry is designed at maximum density, where a few global power nets supply the sensor blocks through power switches, which can be used to power down malfunctioning sensor regions. It employs 26 cm long on-chip data transmission at 1 Gb/s with asynchronous, data-driven readout with the aim of preserving time of arrival and time over threshold. MOST test results validated the concept of power domain switching and data transmission over 26 cm stitched lines for the implementation of the full-size, full-functionality ITS3 prototype sensor, MOSAIX.   This contribution shows the performance of the MOST, including results on its efficiency, jitter and biasing uniformity.",
+  "authors": [
+    "Isis Hobus"
+  ],
+  "published": "2026-12-15T12:13:13Z",
+  "updated": "2026-12-15T12:13:13Z",
+  "categories": [
+    "physics.ins-det"
+  ],
+  "primary_category": "physics.ins-det"
+}

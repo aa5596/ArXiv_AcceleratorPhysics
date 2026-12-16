@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2601.00719v3",
+  "url": "https://arxiv.org/abs/2601.00719v3",
+  "pdf_url": "https://arxiv.org/pdf/2601.00719v3.pdf",
+  "title": "Rayleigh-Taylor instability in partially ionized plasmas: A two-fluid approach",
+  "abstract": "We propose a new two-fluid model for a partially ionized magnetoplasma under gravity, in which electrons and neutrals are treated as a single fluid, while singly charged positive ions are a separate fluid. We observe that the classical result of Rayleigh-Taylor instability (RTI) [also known as gravitational instability] in fully ionized plasmas becomes significantly modified by the influence of ion-neutral collisions (with frequency $ν_{\\rm{in}}$) and transverse wave numbers ($k_x$ and $k_y$). The instability growth rate can be enhanced or decreased depending on the values of the wave number and ion magnetization ratios, $κ\\equiv k_x/k_y$ and $f\\equivν_{\\rm{in}}/Ω_{\\rm{ci}}$, where $Ω_{\\rm{ci}}$ is the ion-cyclotron frequency. We also estimate the growth rates relevant to the Earth's ionospheric E-region and laboratory experiments, noting that such growth rates can have a maximum for $κ,~f<1$ and a minimum for $f\\sim1$ irrespective of the value of $κ$. It is found that the instability timescales range from less than a second to approximately a minute.",
+  "authors": [
+    "A. P. Misra",
+    "V. Krishan"
+  ],
+  "published": "2026-01-02T15:19:07Z",
+  "updated": "2026-12-14T12:28:21Z",
+  "categories": [
+    "physics.plasm-ph",
+    "astro-ph.SR"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

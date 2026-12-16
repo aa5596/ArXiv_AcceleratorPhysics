@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2105.08536v3",
+  "url": "https://arxiv.org/abs/2105.08536v3",
+  "pdf_url": "https://arxiv.org/pdf/2105.08536v3.pdf",
+  "title": "Frequency measurements beyond the Heisenberg time-energy limit with a single atom",
+  "abstract": "It is generally believed to be impossible to estimate the frequency of a near-resonant field with a single atom to a precision better than the inverse of the measurement time. The reason being that information on the field frequency can be used to infer the atomic transition and the Heisenberg time-energy (T-E) relation limits the precision of this estimation. The Heisenberg relation also bounds the precision of quantum computers for Hamiltonian estimation, frequency/period estimation , order finding and quite generally according to the framework of quantum signal processing. Here we demonstrate a frequency estimation technique with an uncertainty orders of magnitude below the Heisenberg limit. In doing so we demonstrate a classical algorithm that outperforms both the quantum Fourier transform and Kitaev's quantum phase estimation algorithm. The results suggest that entanglement provides no advantage to quantum sensing or quantum computing in general.",
+  "authors": [
+    "Liam P. McGuinness"
+  ],
+  "published": "2021-05-18T14:06:56Z",
+  "updated": "2026-12-15T17:21:18Z",
+  "categories": [
+    "quant-ph",
+    "physics.ins-det"
+  ],
+  "primary_category": "quant-ph"
+}

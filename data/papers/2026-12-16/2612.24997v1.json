@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2612.24997v1",
+  "url": "https://arxiv.org/abs/2612.24997v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.24997v1.pdf",
+  "title": "The competition between Ohmic and drag based heating in laser-driven isochoric plasmas",
+  "abstract": "Energy deposition using laser-driven fast (relativistic) electrons is an efficient and effective method for creating hot high-density plasmas at constant volume. The energy deposition process involves a complex interplay between Ohmic and drag-heating that determines the target electron temperature and temperate gradients. Here we present a computational study, using the hybrid particle-in-cell code ZEPHYROS to investigate the competition between drag and Ohmic heating. A reduced analytical model is provided to elucidate the results and to identify the general dependencies of Ohmic and drag-heating with ion density, laser intensity and pulse length. The results indicate that the two heating mechanisms are weakly dependent on the fast electron density with the strongest gradients resulting from Ohmic heating. Drag heating dominates in a target at greater depths, at higher density, and when using longer laser pulse lengths. This establishes the practicalities for guiding fast electron isochoric heating experiments.",
+  "authors": [
+    "R. A. B. Alraddadi",
+    "A. P. L. Robinson",
+    "Raoul M G M Trines",
+    "N. C. Woolsey"
+  ],
+  "published": "2026-12-15T17:59:37Z",
+  "updated": "2026-12-15T17:59:37Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph",
+  "doi": "10.1063/5.0333940"
+}

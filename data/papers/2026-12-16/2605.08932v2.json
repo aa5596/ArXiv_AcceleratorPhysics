@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2605.08932v2",
+  "url": "https://arxiv.org/abs/2605.08932v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.08932v2.pdf",
+  "title": "Tunable hexagonal coaxial multicavities for high-frequency axion haloscopes",
+  "abstract": "High-frequency axion haloscopes are limited by the reduction of resonant volume as the operating frequency increases. We numerically investigate a tunable hexagonal coaxial multicavity architecture operating near 30 GHz and constrained to an outer radius of 25 mm. Double- and triple-subcavity configurations, coupled through radial inductive irises and tuned by synchronous rotation of the internal prisms, improve the cavity figure of merit, $Q_0V^2C^2$, by factors of 2.2 and 3.15, respectively, compared with the single-cavity design. A 100-mm-long double-multicavity reaches a maximum figure of merit of approximately 110 L$^2$. However, the increased modal density introduces mode crossings, hybridization, and local sensitivity losses, limiting the reliably trackable interval to 29.74-30.07 GHz. Under the assumed conditions, the projected 90% confidence sensitivities are approximately $3.62\\cdot10^{-13}$ GeV$^{-1}$ for the copper-HEMT configuration and $8.5\\cdot10^{-14}$ GeV$^{-1}$ for the ReBCO-SPA benchmark. The integration times per tuning step are chosen to give approximately the same total acquisition time of 130 days over the conservative interval, excluding operational overheads. These results demonstrate the potential of hexagonal coaxial multicavities for high-mass axion searches and identify mode tracking, alignment, and tuning control as key experimental challenges.",
+  "authors": [
+    "J. M. García-Barceló",
+    "Jose R. Navarro-Madrid",
+    "Alejandro Díaz-Morcillo"
+  ],
+  "published": "2026-05-09T13:06:00Z",
+  "updated": "2026-12-15T14:37:38Z",
+  "categories": [
+    "hep-ex",
+    "physics.ins-det"
+  ],
+  "primary_category": "hep-ex",
+  "doi": "10.1103/68c3-3wnr"
+}

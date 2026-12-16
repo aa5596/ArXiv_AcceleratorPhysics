@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2612.22843v1",
+  "url": "https://arxiv.org/abs/2612.22843v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.22843v1.pdf",
+  "title": "Test-Beam Performance of Monolithic PicoAD Sensors Irradiated with Protons up to $1\\times10^{16}$ n$_{\\rm eq}$/cm$^2$",
+  "abstract": "Monolithic silicon pixel ASIC prototypes with the PicoAD sensor, a continuous deep gain layer integrated in a 130 nm SiGe BiCMOS process, were irradiated with 18 MeV protons to fluences between $9\\times10^{13}$ and $1\\times10^{16}$ n$_{\\rm eq}$/cm$^2$ and tested with 120 GeV/c pions at the CERN SPS. This contribution presents preliminary results on detection efficiency and time resolution as a function of sensor bias voltage, at a front-end electronics power density of 1.0 W/cm$^2$ and a threshold of seven times the voltage noise. Up to $1\\times10^{15}$ n$_{\\rm eq}$/cm$^2$, an efficiency above 98.7% and a time resolution of 13-16 ps are obtained at 180 V, close to those of the unirradiated ASIC. At $3\\times10^{15}$ n$_{\\rm eq}$/cm$^2$, a bias of 400 V is needed to reach 97% efficiency with a time resolution of 30 ps, while at $1\\times10^{16}$ n$_{\\rm eq}$/cm$^2$ the efficiency stays below 10% up to 300 V, the highest sensor bias voltage reachable before early breakdown of this ASIC. The most probable amplitude, measured for tracks in the pixel core, and the slew rate at the timing threshold show that these trends are driven by gain loss.",
+  "authors": [
+    "M. Milanesio",
+    "T. Moretti",
+    "R. Cardella",
+    "C. A. Fenoglio",
+    "L. Iodice",
+    "T. Kugathasan",
+    "V. Sriskaran",
+    "I. Mateu",
+    "S. Braccini",
+    "M. Elviretti",
+    "H. Rücker",
+    "F. Cadoux",
+    "R. Cardarelli",
+    "S. Débieux",
+    "Y. Favre",
+    "D. Ferrere",
+    "S. Gonzalez-Sevilla",
+    "M. Nessi",
+    "L. Paolozzi",
+    "G. Iacobucci"
+  ],
+  "published": "2026-12-14T18:17:50Z",
+  "updated": "2026-12-14T18:17:50Z",
+  "categories": [
+    "physics.ins-det",
+    "hep-ex"
+  ],
+  "primary_category": "physics.ins-det"
+}

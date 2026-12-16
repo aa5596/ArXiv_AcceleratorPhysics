@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2612.23191v1",
+  "url": "https://arxiv.org/abs/2612.23191v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.23191v1.pdf",
+  "title": "Impact of Parasitic Modes in Two-Dimensional Magnetorotational Instability at High Reynolds Numbers",
+  "abstract": "The magnetorotational instability (MRI) generates channel flows whose disruption can produce thin current sheets, plasmoids, and vortices. We examine how these structures affect angular momentum transport using two-dimensional, zero-net-flux shearing-box MHD simulations with explicit resistivity and viscosity. At high magnetic Reynolds number, current sheets fragment into plasmoid chains and the magnetic spectrum develops a transient range near $k^{-2.2}$ before softening at later times. Increasing resistivity suppresses this fine structure and reduces the late-time stresses; changing viscosity at fixed high magnetic Reynolds number has a weaker effect over our parameter range. Despite large changes in morphology, the initial peak Maxwell and Reynolds stresses remain within approximately one order of magnitude across a baseline resolution sequence from $128^2$ to $8192^2$. The Maxwell and Reynolds stresses, normalized by the magnetic and fluctuation kinetic energies, respectively, show approximately constant stages during nonlinear evolution. Where these plateaus persist, their levels are broadly similar across resolutions, while their duration remains sensitive to resolution. Stronger resistivity shortens this stage, whereas increasing viscosity at fixed low resistivity retains the broad baseline behavior. These findings suggest that approximate initial peak stresses and normalized stress levels during plateaus require less resolution than detailed current-sheet morphology.",
+  "authors": [
+    "Liang Wang",
+    "Chuanfei Dong",
+    "James M. Stone",
+    "Muni Zhou"
+  ],
+  "published": "2026-12-14T19:08:32Z",
+  "updated": "2026-12-14T19:08:32Z",
+  "categories": [
+    "astro-ph.HE",
+    "astro-ph.SR",
+    "physics.plasm-ph"
+  ],
+  "primary_category": "astro-ph.HE",
+  "doi": "10.3847/1538-4357/aecb48"
+}

@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2602.22614v2",
+  "url": "https://arxiv.org/abs/2602.22614v2",
+  "pdf_url": "https://arxiv.org/pdf/2602.22614v2.pdf",
+  "title": "An Observational Framework for the Identification of Magnetosonic Solitary Structures in Space Plasma Environment",
+  "abstract": "Magnetosonic (MS) solitary structures are localized, nonlinear compressive magnetic pulses commonly identified in near-Earth magnetospheric plasmas using high-cadence, multi-point observations. Extending this identification to heliospheric and solar-wind environments is far harder: most heliospheric missions provide only single-point, lower-cadence measurements, and no observational framework has yet been tested under those constraints. To address this gap, we develop a multi-diagnostic observational framework that identifies candidate structures using explicit, quantitative amplitude and duration criteria, then examines each candidate through pulse shape, magnetic compressibility, minimum-variance hodogram analysis, wavelet and spectral diagnostics, and plasma-parameter analysis, a combination designed to remain applicable under low-cadence, single-point observing conditions. The framework is applied to high-resolution Cluster II magnetic-field, ion, and electron measurements from two geomagnetic storm intervals in solar cycles 24 and 25 (March 2015 and April 2023), testing the method under two independent and distinctly different plasma conditions. Both intervals reveal localized, compressive, non-periodic magnetic pulses whose geometry and spectral character are consistent with magnetosonic solitary behavior; further quantitative tests distinguish these structures from alternative counterparts. Comparing the inferred structure widths with the plasma's characteristic scales shows that only the shortest-duration subset is comparable to ion-kinetic scales, while the electron scales remain well below this, confirming a clear separation between the two regimes. These results show that the framework performs consistently across two distinct magnetospheric storm environments and provide a basis for extending it to low-cadence, single-point heliospheric observations, yet to be tested.",
+  "authors": [
+    "Murchana Khusroo",
+    "Yimnasangla"
+  ],
+  "published": "2026-02-26T04:39:35Z",
+  "updated": "2026-12-14T14:43:21Z",
+  "categories": [
+    "astro-ph.SR",
+    "astro-ph.EP",
+    "physics.plasm-ph"
+  ],
+  "primary_category": "astro-ph.SR"
+}

@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.24170v1",
+  "url": "https://arxiv.org/abs/2612.24170v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.24170v1.pdf",
+  "title": "Characterising Multi-Grid T-REX Prototypes with the EMMA Thermal Neutron Beam",
+  "abstract": "The thermal neutron response of two prototype Multi-Grid detectors, TRP-1 and TRP-3, has been measured at the EMMA test beam line of the ISIS neutron spallation source. This tested the ability of internal grid shielding to reduce the sensitivity of the detector to neutrons which scatter from material in and around the Multi-Grid before detection. Multiple scattering produces tails on the time-of-flight distributions, which can mask contributions from relatively weak inelastic processes. The detectors employed nominally identical configurations of the normal blades of the grids. However TRP-1 used radio-purity Al for the radial blades, while TRP-3 had Ni-plated Al/ radial blades, which provide the internal neutron shielding. Measurements have been made with the detectors placed directly in the neutron beam and also for neutron scattering from a vanadium sample, with the detectors located below the sample. The data are compared with a Geant-4 based model of the experiment.",
+  "authors": [
+    "A. Backis",
+    "M. Aouane",
+    "D. Pfeiffer",
+    "J. R. M. Annand",
+    "F. Piscitelli",
+    "R. Andersson",
+    "K. Fissum",
+    "K. Livingston",
+    "G. Mauri",
+    "D. Raspino"
+  ],
+  "published": "2026-12-15T10:25:57Z",
+  "updated": "2026-12-15T10:25:57Z",
+  "categories": [
+    "physics.ins-det"
+  ],
+  "primary_category": "physics.ins-det"
+}

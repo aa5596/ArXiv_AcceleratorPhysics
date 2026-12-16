@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.23521v1",
+  "url": "https://arxiv.org/abs/2612.23521v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.23521v1.pdf",
+  "title": "High-Permeability Magnetic Materials as Transducers of Exotic Fields",
+  "abstract": "Exotic fields associated with ultralight dark matter and spin-dependent fifth forces can couple to electron spins and drive magnetization in magnetic materials. We investigate high-permeability magnetic materials as transducers that convert such fields into physical Maxwell magnetic fields. Within a quasistatic linear-response model for spin-dominated materials, we retain the spatial divergence of the effective spin-coupling field and derive the exact magnetic response at the center of a spherical shell driven by a finite-range monopole--dipole interaction. In the high-permeability limit, the signal amplification factor scales as $(3/2)(λ_{\\rm C}/r_a)^2e^{r_a/λ_{\\rm C}}$ for a cavity radius $r_a$ much larger than the interaction range $λ_{\\rm C}$. In this limit, the dominant Yukawa attenuation is governed by the shorter source-to-inner-surface distance rather than the full source--detector separation, with magnetostatic transmission conveying the signal to the detector. At a fixed source-to-inner-surface distance no larger than the interaction range, the absolute signal gain relative to the direct interaction at the same source--detector separation is maximized at $r_a\\simeq4λ_{\\rm C}$. We further establish a general high-permeability boundary condition for closed shells and recover the exact correspondence with conventional magnetic shielding in the spatially uniform limit relevant to ultralight axion dark matter. These results reveal the crucial role of the spatial structure of exotic fields in magnetic transduction and establish a theoretical framework for exploiting magnetic materials as signal transducers in searches for new physics.",
+  "authors": [
+    "Yiwei Huang",
+    "Chunlong Li",
+    "Yu Zhang",
+    "Fei Xue"
+  ],
+  "published": "2026-12-15T01:08:06Z",
+  "updated": "2026-12-15T01:08:06Z",
+  "categories": [
+    "hep-ph",
+    "astro-ph.CO",
+    "hep-ex",
+    "physics.atom-ph",
+    "physics.ins-det"
+  ],
+  "primary_category": "hep-ph"
+}

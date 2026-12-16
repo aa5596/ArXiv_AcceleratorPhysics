@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2612.23480v1",
+  "url": "https://arxiv.org/abs/2612.23480v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.23480v1.pdf",
+  "title": "Alteration of nonlinear cascade topology of turbulence in shear flows: the two-dimensional case",
+  "abstract": "Turbulent cascades are conventionally understood mainly as radial transfers of energy across scales in Fourier space. We demonstrate that in shear flows the topology of nonlinear transfers is fundamentally altered: besides the classical direct/inverse cascade, shear gives rise to a non-canonical anisotropic transverse cascade that redistributes energy over wavevector orientations. This angular transfer replenishes perturbation modes capable of transient, or nonmodal growth, thereby providing a positive feedback loop between nonlinear and linear processes in the flow. We study specific properties and quantitative characteristics of the nonlinear inverse and shear-induced transverse cascades in 2D shear flow turbulence by combining direct numerical simulations and analysis in the Fourier plane. To this end, we introduce diagnostic quantities based on angular and radial integration of nonlinear transfer functions in the Fourier plane to quantify and compare the intensities of both types of cascade. We show that the shear-induced transverse cascade dominates over the inverse cascade across a broad range of wavenumbers, while the inverse cascade is weakened by shear. Thus, the nonlinear transverse cascade emerges as the dominant nonlinear process in 2D shear turbulence. The quantitative analysis presented here can be naturally extended to turbulence in 3D shear flows.",
+  "authors": [
+    "L. Burdiladze",
+    "G. Mamatsashvili",
+    "G. Chagelishvili",
+    "R. Chanishvili",
+    "F. Stefani"
+  ],
+  "published": "2026-12-15T00:09:16Z",
+  "updated": "2026-12-15T00:09:16Z",
+  "categories": [
+    "physics.flu-dyn",
+    "nlin.CD",
+    "physics.ao-ph",
+    "physics.geo-ph",
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.flu-dyn"
+}

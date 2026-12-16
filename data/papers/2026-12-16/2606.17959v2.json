@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2606.17959v2",
+  "url": "https://arxiv.org/abs/2606.17959v2",
+  "pdf_url": "https://arxiv.org/pdf/2606.17959v2.pdf",
+  "title": "A High-Precision Frequency-Deviation Measurement Method Based on All-Phase FFT with FPGA Implementation for Frequency-Locking Applications",
+  "abstract": "High-precision frequency-deviation measurement is essential for compact frequency locking instrumentation. This article presents an all-phase fast Fourier transform (APFFT) method that estimates the phase in the frequency domain without window-induced bias. The (2N-1)-point input record is converted into an N-point all-phase sequence whose spectral peak phase equals that of the center sample of the single-tone data segment, and the negative-frequency conjugate component is suppressed to second order, so the residual bias scales with the squared magnitude of the window transform and is negligible in practice. An error-propagation model quantifies the achievable noise floor in terms of thermal noise, analog-to-digital converter (ADC) quantization, and sampling-clock jitter. The method is implemented on a single FPGA with N=2048 and evaluated with a 10-MHz input, where the measured noise floor of 2.31 uHz rms at 1 s agrees with the predicted 1.64 uHz rms. In closed-loop operation with a 10-MHz voltage-controlled oscillator locked to a rubidium reference, the residual frequency-deviation standard deviation falls from 12.75 mHz to 4.04 uHz rms at 1 s, and the Allan deviation measured by a commercial phase-noise analyzer improves from $2.04 \\times 10^{-10}$ to $1.05 \\times 10^{-13}$ at 1 s, and from $9.6 \\times 10^{-10}$ to $1.45 \\times 10^{-14}$ at 10 s after locking. These results confirm that the APFFT-based method offers a compact digital solution for frequency measurement with a lower electronic noise floor in high-precision frequency-locking instrumentation.",
+  "authors": [
+    "Qibin Zheng",
+    "Kang Xu",
+    "Jiacheng Yang",
+    "Liguo Zhou",
+    "Li Ding",
+    "Xianfeng Jiang",
+    "Zhaohui Bu"
+  ],
+  "published": "2026-06-16T14:10:28Z",
+  "updated": "2026-12-15T04:07:51Z",
+  "categories": [
+    "physics.ins-det"
+  ],
+  "primary_category": "physics.ins-det"
+}

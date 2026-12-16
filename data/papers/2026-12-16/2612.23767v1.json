@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2612.23767v1",
+  "url": "https://arxiv.org/abs/2612.23767v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.23767v1.pdf",
+  "title": "Geometric Pricing of Sandpile Waves: From Scale Invariance to Local Dissipation",
+  "abstract": "In the Abelian sandpile, a classic model of self-organized criticality, a single grain can trigger an avalanche that unfolds in waves. The sites toppled in a wave form its footprint. Even footprints of identical shape can occur at different rates. We apply a recent theorem by OpenAI on Euclidean tensor pricing to predict these rates from a difference in configurational entropy, and find that a one-bit increase in this difference doubles the frequency of waves with that footprint. Summing these frequencies recovers the cumulative $1/A$ wave-area law in two dimensions. For waves covering at least $s$ sites, the mean count per grain scales as $s^{-1/3}$ in three dimensions and $\\sqrt{\\ln s/s}$ in four. In two dimensions, a local drain at distance $r$ from a fixed source introduces a characteristic wave area $r^2$. Below this scale, wave counts remain unchanged. Above it, the fraction of waves retained approaches the fraction of grains escaping through the outer boundary. Almost every surviving large wave surrounds the drain without toppling it, leaving a hole in its footprint.",
+  "authors": [
+    "Qinghao Yan"
+  ],
+  "published": "2026-12-15T05:32:37Z",
+  "updated": "2026-12-15T05:32:37Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

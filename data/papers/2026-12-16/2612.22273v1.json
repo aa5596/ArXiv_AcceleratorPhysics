@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.22273v1",
+  "url": "https://arxiv.org/abs/2612.22273v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.22273v1.pdf",
+  "title": "Nanosecond unsupervised anomaly detection for real-time data selection in the CMS experiment at the CERN LHC",
+  "abstract": "The first ever deployment of unsupervised anomaly detection algorithms for real-time data selection at the CERN LHC is presented. Two complementary algorithms, AXOL1TL and CICADA, operate within the CMS experiment to identify rare and anomalous collisions without reference to predefined signal hypotheses, preserving sensitivity to unexpected discoveries. During 2024 proton-proton collisions at an energy of 13.6 TeV, more than four billion collision events were selected by these algorithms for permanent storage and analysis. A sub-100 ns inference latency is achieved with the algorithms operating directly on FPGAs at the full 40 MHz LHC collision rate. The hardware-aware design and firmware implementation strategy are described in detail, and performance is evaluated using both simulated benchmark signals and collision data. These results provide a cutting-edge foundation for online model-agnostic data selection through groundbreaking low-latency machine-learning techniques, broadening the discovery reach beyond the limitations of conventional strategies.",
+  "authors": [
+    "CMS Collaboration"
+  ],
+  "published": "2026-12-14T13:45:28Z",
+  "updated": "2026-12-14T13:45:28Z",
+  "categories": [
+    "physics.ins-det",
+    "hep-ex"
+  ],
+  "primary_category": "physics.ins-det"
+}

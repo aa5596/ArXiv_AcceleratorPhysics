@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.25048v1",
+  "url": "https://arxiv.org/abs/2612.25048v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.25048v1.pdf",
+  "title": "Is there coherence in baffle backscattering of ground-based gravitational wave detectors?",
+  "abstract": "We investigate whether coherent backscattering from multiple beamtube baffles can significantly modify the scattered light noise of ground-based gravitational wave detectors. Using FFT optical simulations, we show that fields scattered from different baffles can interfere strongly with the circulating cavity field, even when their complete speckle fields have little spatial overlap. For microscopic phases which are unknown, however, the phase averaged coherent coupling reduces to the conventional incoherent result while coherent effects broaden the distribution of possible couplings for individual realizations. Including correlated baffle motion further restricts coherent contributions, as nonlinear phase wrapping rapidly suppresses the relevant cross terms unless the relative motion remains highly correlated. We test these conclusions against different baffle surface statistics and apply the resulting framework to the Advanced LIGO MX107 shaker experiment. The measured excess can be reproduced by introducing coherence, but only if the recombined optical phases remain correlated over kilometer-scale distances, which is physically unlikely. We therefore find no generic mechanism requiring coherent enhancement and support incoherent addition as the appropriate baseline for baffle scattered light noise budgets.",
+  "authors": [
+    "M. Andrés-Carcasona",
+    "C. Fernando",
+    "A. Effler",
+    "A. Kontos",
+    "A. Ananyeva",
+    "E. Chick",
+    "M. Evans",
+    "A. F. Helmling-Cornell",
+    "H. Yamamoto"
+  ],
+  "published": "2026-12-15T18:28:03Z",
+  "updated": "2026-12-15T18:28:03Z",
+  "categories": [
+    "gr-qc",
+    "physics.ins-det"
+  ],
+  "primary_category": "gr-qc"
+}

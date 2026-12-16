@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2612.24656v1",
+  "url": "https://arxiv.org/abs/2612.24656v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.24656v1.pdf",
+  "title": "Multi-scale Interactions between Tearing Instabilities and Ion-Scale Electron Temperature Gradient Driven Turbulence",
+  "abstract": "Multi-scale interactions between tearing instabilities and microturbulence in a TCV plasma are studied within the gyrokinetic framework. The tearing fluctuations appear in the vicinity of ion-scale electron-temperature-gradient-driven (ETG) modes, allowing mutual interactions to occur. Single-scale simulations that isolate tearing modes (TMs) or ETGs overestimate fluxes compared to those from multi-scale simulations. ETGs give rise to high electrostatic heat fluxes near the peak of the electron temperature gradient, while TMs can flatten the peak and reduce ETG fluxes. TM fluctuations additionally generate zonal flows, further suppressing the electrostatic flux. Single-scale TM simulation conversely exhibits significant electromagnetic heat fluxes due to neoclassical tearing modes (NTMs) driven by perturbed bootstrap current. Including ETG dynamics mitigates TM-induced corrugations, restoring the temperature profile close to equilibrium, thereby decreasing the NTM-driven fluxes. The findings show that multi-scale computations can be essential in capturing turbulence dynamics and anomalous transport in situations with (neoclassical) tearing activity.",
+  "authors": [
+    "T. Jitsuk",
+    "M. J. Pueschel",
+    "M. Kong",
+    "O. Sauter",
+    "E. Poli",
+    "P. W. Terry",
+    "M. Muraglia"
+  ],
+  "published": "2026-12-15T15:19:52Z",
+  "updated": "2026-12-15T15:19:52Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

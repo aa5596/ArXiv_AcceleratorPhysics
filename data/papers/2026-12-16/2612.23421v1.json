@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.23421v1",
+  "url": "https://arxiv.org/abs/2612.23421v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.23421v1.pdf",
+  "title": "Role of temporal asymmetry in laser proton acceleration",
+  "abstract": "Laser temporal pulse shaping has been empirically shown to improve the performance of laser-driven proton sources, but a comprehensive explanation of this effect has proved elusive. We show with experiments, numerical simulations, and analytic theory that post-pulses produced with third-order dispersion can establish a longer-lived accelerating sheath field and increase the maximum proton energy. Our theoretical results quantitatively predict and explain the experimental optimum, providing a path toward optimizing proton beams accelerated by the next generation of multipetawatt lasers.",
+  "authors": [
+    "G. D. Glenn",
+    "G. Jain",
+    "T. Meir",
+    "A. Marret",
+    "N. Popper",
+    "R. Halifa Levi",
+    "T. Catabi",
+    "M. Elkind",
+    "J. Gama",
+    "A. Levanon",
+    "A. Levinson",
+    "S. H. Glenzer",
+    "M. Gauthier",
+    "I. Pomerantz"
+  ],
+  "published": "2026-12-14T22:57:34Z",
+  "updated": "2026-12-14T22:57:34Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

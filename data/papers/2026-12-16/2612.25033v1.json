@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.25033v1",
+  "url": "https://arxiv.org/abs/2612.25033v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.25033v1.pdf",
+  "title": "Study of thermal annealing recovery of silicon photomultipliers irradiated during LHC Run 3",
+  "abstract": "Silicon photomultipliers (SiPMs) are increasingly used in a broad range of applications. Their use in high-radiation environments requires a detailed understanding of radiation-damage build-up and recovery mechanisms to ensure reliable long-term operation. Low-temperature operation and thermal annealing are commonly employed to mitigate the effects of radiation-induced defects and preserve detector performance. We studied the radiation-damage build-up and annealing recovery in 18 Hamamatsu S13360 SiPMs with microcell pitches of 25, 50, and $75~\\upmu$m, exposed to radiation in the ALICE experiment during the 2025 and 2026 LHC pp and Pb--Pb data-taking campaigns. During the 2026 campaign, three SiPMs were operated at room temperature and their reverse current was monitored. The evolution of the reverse current and dark count rate (DCR) reflects the interplay between radiation-damage build-up and room-temperature annealing. Dedicated measurements performed at $-40\\,^\\circ$C before and after annealing cycles at $80\\,^\\circ$C confirmed a substantial recovery from radiation-induced DCR degradation.A phenomenological model combining radiation-damage build-up and thermal annealing was developed and provides a good description of the DCR evolution measured during the 2026 campaign. The model and the results on cooling and annealing were used to investigate an operating scenario combining low-temperature operation with periodic high-temperature annealing under the conditions envisaged for the future ALICE~3 RICH detector.",
+  "authors": [
+    "A. Di Mauro",
+    "R. Liotino",
+    "M. N. Mazziotta",
+    "E. Nappi",
+    "N. Nicassio",
+    "M. K. Odeyinde",
+    "V. Peskov",
+    "G. Volpe"
+  ],
+  "published": "2026-12-15T18:17:19Z",
+  "updated": "2026-12-15T18:17:19Z",
+  "categories": [
+    "physics.ins-det",
+    "astro-ph.IM",
+    "hep-ex"
+  ],
+  "primary_category": "physics.ins-det"
+}

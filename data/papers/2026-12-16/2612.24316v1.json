@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2612.24316v1",
+  "url": "https://arxiv.org/abs/2612.24316v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.24316v1.pdf",
+  "title": "Characterisation of pixel test structures for the ALICE 3 Inner Tracker",
+  "abstract": "A major upgrade of the ALICE experiment is foreseen for Run 5 of the LHC. The new retractable Vertex Detector (VD) is a crucial component of the upgraded experiment and will achieve an unprecedented pointing resolution owing to its close proximity to the interaction point, with three layers installed inside the beam pipe, in combination with a low material budget. Monolithic active pixel sensors are ideally suited, yet require significant research and development to meet the combined requirements in position and time resolution as well as radiation hardness, all while limiting the power consumption. In addition, the desired position resolution of 2.5 $μ$m and, thus, a pixel pitch of 10 $μ$m requires an unprecedented integration density. To this end, small-pitch prototypes are characterised in view of charge collection properties to pave the way towards a pixel chip targeting the requirements of the ALICE 3 Vertex Detector. A second variant of the pixel chip will be adapted to the needs of the tracker layers (barrel and forward disks) surrounding the VD up to a radius of 80 cm.   In this contribution, the pixel chip requirements and design concepts for the vertexing and tracking layers will be presented. Particular focus will be given to the characterisation of prototypes to validate the required technological steps towards ALICE 3, including laboratory measurements and test beam campaigns.",
+  "authors": [
+    "Isis Hobus"
+  ],
+  "published": "2026-12-15T11:58:00Z",
+  "updated": "2026-12-15T11:58:00Z",
+  "categories": [
+    "physics.ins-det"
+  ],
+  "primary_category": "physics.ins-det"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.23638v1",
+  "url": "https://arxiv.org/abs/2612.23638v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.23638v1.pdf",
+  "title": "Plasma-driven hydrogen permeation through pulsed-laser-deposited B-N-O films on nickel",
+  "abstract": "Boronization and boron or boron nitride powder injection leave boron-containing layers on plasma-facing surfaces, and hydrogen transport through them bears on recycling, retention and tritium permeation. We measured hydrogen permeation through 50 $μ$m Ni membranes at 500 $^\\circ$C, bare and coated with a micrometre-thick, boron-rich B-N-O film deposited by pulsed laser deposition from a hexagonal BN target; the films consist of plate-like grains with 15-23 at.% oxygen and crystalline h-BN domains. The upstream face was exposed to hydrogen at $2.0\\times10^{-2}$ Torr (2.7 Pa), first alone and then with a hot-cathode discharge. Through bare Ni the plasma-driven flux, the increase above the gas-driven level, reached $(2.0$-$2.3)\\times10^{18}$ H m$^{-2}$ s$^{-1}$. At 390 s after ignition an intact film lowered this flux 56-75-fold and a damaged film 28-43-fold, and at their maxima the films lowered it 13-22-fold, while the gas-driven flux was not reduced. Through the intact film the plasma-driven flux built up over the 27-min discharge; through the damaged film part of it arrived within a minute. On bare Ni the gas-driven flux, set by dissociative uptake, is 1/100-1/180 of the diffusion-limited flux, and the plasma, which bypasses this step, raises the dissolved hydrogen concentration about tenfold. The film does not hinder the uptake of molecular hydrogen but impedes or returns plasma-supplied hydrogen, as overlapping grains would, with gas passing between them and plasma particles landing on them. The slow build-up points to hydrogen storage or transport in the film. On a plasma-facing wall such a layer would lower and delay plasma-driven hydrogen uptake by the metal.",
+  "authors": [
+    "Arseniy A. Kuzmin",
+    "Shusuke Dochi",
+    "Haruto Yamamoto",
+    "Rei Kawabata",
+    "Jinya Hayashi",
+    "Taiichi Shikama",
+    "Tomoko Kawate",
+    "Takumi Onchi",
+    "Masahiro Hasuo",
+    "Kazuaki Hanada",
+    "Suguru Masuzaki"
+  ],
+  "published": "2026-12-15T03:12:41Z",
+  "updated": "2026-12-15T03:12:41Z",
+  "categories": [
+    "physics.plasm-ph",
+    "cond-mat.mtrl-sci"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

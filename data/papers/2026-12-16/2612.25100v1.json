@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2612.25100v1",
+  "url": "https://arxiv.org/abs/2612.25100v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.25100v1.pdf",
+  "title": "Electron energy flow in collisional plasma: fluid closures and kinetic description",
+  "abstract": "We analyze electron energy transport in weakly ionized collisional plasma using angular moments of the electron distribution function rather than velocity moments with a closure of the moment chain. The first two angular moments give a Fokker-Planck (FP) kinetic equation for the isotropic part of the distribution function in the phase space of position and energy, in which the particle and energy fluxes of the fluid models are the two lowest energy moments of one energy-resolved flux. The energy-flux closures form a family defined by four integrals of the local distribution function. For a non-Maxwellian electron energy distribution function, the energy flux contains terms that are commonly neglected; we call the closure that retains them the Allis closure. We examine these terms for the positive column in atomic and molecular gases, a capacitively coupled discharge, and plasma stratification in noble gases. In the nitrogen column, the fluid model with the Allis closure reproduces the axial field, density, and potential, but the maximum radial energy flow is up to 2.6 times the kinetic one. In the capacitive discharge, the fluid closures overestimate the bulk heat flux by one to two orders of magnitude. In fluid models of the argon column, ionization waves arise from two mechanisms: the density-gradient term in the energy flux at low currents, and the nonlinear dependence of the ionization rate on electron density at higher currents. In a periodic column, the fluid wave with tabulated transport coefficients has the growth rate and amplitude obtained with the FP solver, which resolves the energy flow in phase space, but its phase velocity is four to five times lower. The validity of the fluid description depends on the ratio of the plasma's spatial and temporal scales to the electron energy-relaxation length and time, which depend on kinetic energy and ionization degree.",
+  "authors": [
+    "Vladimir I. Kolobov"
+  ],
+  "published": "2026-12-15T18:45:03Z",
+  "updated": "2026-12-15T18:45:03Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

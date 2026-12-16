@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.22442v1",
+  "url": "https://arxiv.org/abs/2612.22442v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.22442v1.pdf",
+  "title": "Fast, CPU-based Electron Event Clustering of TPX3 Files for Electron Microscopy",
+  "abstract": "The availability of very fast, high-dynamic-range hybrid pixel detectors (HPD) has opened up a number of new possibilities for 4D scanning transmission electron microscopy, in particular for dose-sensitive samples including cryo-preserved biological material. The Timepix3 HPD supports an event-driven readout mode with nanosecond time resolution, removing the constraints on scanning speeds especially for low-dose imaging. Timepix3 acquisitions result in very large quantities of data that must be processed with a technique known as electron clustering to reduce file sizes and improve data quality. Here we present a lightweight, parallelized CPU-based software written in Rust for clustering event streams produced by an Amsterdam Scientific Instruments (ASI) Timepix3 CheeTah detector at speeds of more than 150 Mhit/s. This software also extracts time to digital converter (TDC) events to resolve scan position, and can be adjusted for arbitrary detector chip layouts. We conduct a search to find the optimal parameters for clustering and processing efficiency.",
+  "authors": [
+    "Lucas J Martin",
+    "Daniel Schäfer",
+    "Bonnie J Murphy"
+  ],
+  "published": "2026-12-14T15:11:22Z",
+  "updated": "2026-12-14T15:11:22Z",
+  "categories": [
+    "physics.ins-det",
+    "physics.bio-ph"
+  ],
+  "primary_category": "physics.ins-det"
+}
