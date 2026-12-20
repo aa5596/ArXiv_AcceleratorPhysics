@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2212.01143v3",
+  "url": "https://arxiv.org/abs/2212.01143v3",
+  "pdf_url": "https://arxiv.org/pdf/2212.01143v3.pdf",
+  "title": "A quasi-isodynamic configuration with good confinement of fast ions at low plasma $β$",
+  "abstract": "A new quasi-isodynamic stellarator configuration optimized for the confinement of energetic ions at low plasma $β$ is obtained. The numerical optimization is carried out using the STELLOPT suite of codes. New proxies to measure closeness to quasi-isodynamicity and quality of fast ion confinement have been included. The new configuration has poloidally closed contours of magnetic field strength, low magnetic shear and a rotational transform profile allowing an island divertor. It shows ideal and ballooning magnetohydrodynamic stability up to $β= 5%$, reduced effective ripple, with $ε_{eff} < 0.5%$ in the plasma core. Even at low $β$, the configuration approximately satisfies the maximum-$J$ property, and the confinement of fast ions is good at $β\\sim 1.5%$ and becomes excellent at reactor values, $β\\sim 4%$. An evaluation of the $D_{31}$ neoclassical mono-energetic coefficient supports the expectation of a reduced bootstrap current for plasmas confined in quasi-isodynamic configurations. A set of filamentary coils that preserve the good confinement of fast ions in the core is presented.",
+  "authors": [
+    "E. Sánchez",
+    "J. L. Velasco",
+    "I. Calvo",
+    "S. Mulas"
+  ],
+  "published": "2022-12-02T12:44:30Z",
+  "updated": "2026-12-15T10:41:49Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph",
+  "doi": "10.1088/1741-4326/accd82"
+}

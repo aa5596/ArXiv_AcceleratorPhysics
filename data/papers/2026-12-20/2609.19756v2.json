@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2609.19756v2",
+  "url": "https://arxiv.org/abs/2609.19756v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.19756v2.pdf",
+  "title": "Rapidity-Coupled Spin Dynamics in Pulsed Laser Fields: Exact Light-Front Solutions, Numerical Benchmarks, and Physics-Informed Neural Networks",
+  "abstract": "The spin of an electron crossing a few-cycle laser pulse raises two distinct questions: what rotation remains after the pulse, and what the polarization does while the field is on, where the carrier-envelope phase (CEP) fixes how the carrier sits under the envelope. For a plane-wave pulse both have exact answers within the classical Lorentz and Bargmann--Michel--Telegdi equations. For linear polarization and an electron initially at rest, the rest-frame polarization rotates through $Σ=2\\arctan(a_{x}/2)+a_{e}a_{x}$, with $a_{x}$ the normalized vector potential and $a_{e}$ the anomaly; an explicit transfer operator extends the solution to arbitrary initial momentum and spin. The electric field sets the rate of rotation and the potential the accumulated angle, so that, for linear polarization and a potential that returns to its initial value, a transient rotation of more than twenty degrees coexists with a net rotation that vanishes for every CEP. The peak transient angle varies with the CEP by $3.02^{\\circ}$ for a two-cycle and by $0.22^{\\circ}$ for an eight-cycle pulse at $a_{0}=0.42$; this sensitivity is governed by the curvature of the envelope and falls as the inverse square of the pulse length. For an 800-nm carrier these parameters correspond to a reference intensity of $3.8\\times10^{17}\\,\\mathrm{W\\,cm^{-2}}$ and transient kinetic energies up to 45 keV, where the quantum parameter is of order $10^{-6}$; radiation reaction and finite focusing are quantified as corrections. For elliptical polarization we derive the next-order correction to the net-rotation holonomy in closed form. The exact solution finally serves as a benchmark for fixed-step integrators and for a physics-informed neural network, which is validated against it and is not the source of the physical results.",
+  "authors": [
+    "N. S. Akintsov",
+    "A. P. Nevecheria",
+    "S. N. Andreev",
+    "Qing-Hua Qin"
+  ],
+  "published": "2026-09-17T06:26:54Z",
+  "updated": "2026-12-15T21:00:55Z",
+  "categories": [
+    "physics.optics",
+    "physics.plasm-ph",
+    "quant-ph"
+  ],
+  "primary_category": "physics.optics"
+}

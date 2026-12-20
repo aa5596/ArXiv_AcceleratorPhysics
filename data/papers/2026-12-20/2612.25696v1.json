@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2612.25696v1",
+  "url": "https://arxiv.org/abs/2612.25696v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.25696v1.pdf",
+  "title": "Magnetohydrodynamic theory of ionizing deflagration current sheets",
+  "abstract": "Coaxial plasma accelerators operating in deflagration mode supply the plasma of flow Z-pinch devices. In this mode a current sheet ionizes neutral gas permeated by magnetic flux and exhausts plasma at high speed. Here, the deflagration current sheet is treated as a steady discontinuity powered by Poynting flux alone. The conservation laws admit a family of exhaust states parameterized by the ratio of magnetic fields across the sheet, a Hugoniot curve. Plasma heating is not prescribed, instead arising self-consistently from the conservation relations. The deflagration Hugoniot attains its greatest mass flux at a Chapman-Jouguet state, where the exhaust is choked at the fast magnetosonic speed. When ionization cost is included, fully ionized exhaust is possible only when the upstream ratio of electric to magnetic fields exceeds 85% of the critical ionization velocity. The load voltage of the choked state is found to vary as the cube of current and inversely with mass flow. While further closure requires knowledge of ionization kinetics and transport, the Rankine-Hugoniot relations presented here remain valid in any case.",
+  "authors": [
+    "Daniel W. Crews",
+    "Ralph Kube",
+    "Eric T. Meier",
+    "Andrew S. Richardson",
+    "Whitney R. Thomas"
+  ],
+  "published": "2026-12-16T00:44:51Z",
+  "updated": "2026-12-16T00:44:51Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.25610v1",
+  "url": "https://arxiv.org/abs/2612.25610v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.25610v1.pdf",
+  "title": "Nonlinear gyrokinetic prediction of core plasma profiles in the ASDEX-Upgrade tokamak using PORTALS-GX",
+  "abstract": "Accurate prediction of fusion plasma density and temperature profiles is essential for assessing confinement and guiding the design of fusion devices. In this work, we introduce PORTALS-GX, a novel profile prediction framework that couples the Bayesian optimization capabilities of PORTALS (P. Rodriguez-Fernandez, 2024) with the pseudo-spectral, GPU-native, nonlinear flux-tube gyrokinetic code GX (N. Mandell, 2024). To assess the physics fidelity of GX, we first conduct a detailed linear and nonlinear comparison against CGYRO for a realistic tokamak equilibrium --- an ASDEX-Upgrade (AUG) negative triangularity (NT) H-mode discharge (B. Vanovac, 2024). Stand-alone simulations reveal that while GX accurately captures dominant ion-temperature gradient (ITG) turbulence, the simplified Dougherty collision operator tends to over-damp trapped-electron modes (TEM) and fails to capture micro-tearing modes (MTM). We then present the first application of GX to tokamak profile prediction, and the first experimental validation of GX for a tokamak, by using PORTALS-GX to predict the steady-state electron temperature, ion temperature, and electron density profiles of the AUG discharge. The predicted profiles show good agreement with both experimental measurements and previous PORTALS-CGYRO predictions across most of the radial locations to within 20% fractional error, as transport in these regions is ITG-dominated. Deviations are primarily observed in the electron temperature profile which is more sensitive to TEM-driven transport, and is most significant in the deep core which is TEM-dominated and MHD-unstable. We conclude that PORTALS-GX is a reliable framework for predicting profiles in ITG-dominated regimes, enabling high physics fidelity, efficient computation, and flexible geometries for both tokamaks and stellarators.",
+  "authors": [
+    "X. Wang",
+    "P. Rodriguez-Fernandez",
+    "N. Howard",
+    "B. Vanovac",
+    "R. Bielajew",
+    "P. Mantica",
+    "T. Happel",
+    "A. E. White",
+    "the ASDEX Upgrade Team",
+    "the EUROfusion Tokamak Exploitation Team"
+  ],
+  "published": "2026-12-15T23:18:01Z",
+  "updated": "2026-12-15T23:18:01Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.25543v1",
+  "url": "https://arxiv.org/abs/2612.25543v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.25543v1.pdf",
+  "title": "In situ evidence for the physical outer boundary of the solar corona from Parker Solar Probe",
+  "abstract": "The outer boundary of the solar corona is conventionally defined by the Alfvén surface, the region (more complex than a simple surface) where the solar wind speed becomes greater than the Alfvén speed. This region, however, does not show fundamental changes in the characteristics of the solar wind or its embedded fluctuations. Here we show, using Parker Solar Probe data, that a region exists where the plasma and magnetic field fluctuation characteristics appear to change abruptly. Surveying Parker Solar Probe encounters 8 to 27, Alfvénic fluctuations are found to be in two distinct states. Close to the Sun, their energy is concentrated near 6.5 mHz (~2.5 minutes), consistent with remote sensing observations in the lower corona, and the 1/f range is absent. Farther out, the energy has spread into the 1/f range of solar-wind turbulence and signatures of any characteristic launch frequency appear to be lost. In 17 of 20 encounters the probe passes between the two states abruptly, at a median of 18 solar radii, close to but not at the Alfvén surface, even within a single coronal hole. We interpret this change as the crossing of a physical boundary, the coronal boundary, within which the plasma still carries the signal of its source.",
+  "authors": [
+    "Zesen Huang",
+    "Marco Velli",
+    "Richard J. Morton",
+    "Lorenzo Matteini",
+    "Jasmine Wu",
+    "Yuliang Ding",
+    "Kai Jaffarove",
+    "Anna Tenerani",
+    "Thomas A. Schad"
+  ],
+  "published": "2026-12-15T21:59:07Z",
+  "updated": "2026-12-15T21:59:07Z",
+  "categories": [
+    "astro-ph.SR",
+    "physics.plasm-ph",
+    "physics.space-ph"
+  ],
+  "primary_category": "astro-ph.SR"
+}

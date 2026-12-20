@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.24965v1",
+  "url": "https://arxiv.org/abs/2612.24965v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.24965v1.pdf",
+  "title": "Kinetic Theory of Chirally Birefringent Plasmas: Instabilities, Screening, and Thermal Effects",
+  "abstract": "We investigate the thermal corrections to the transverse electric response of a birefringent plasma within the framework of the classical Vlasov equation. The birefringence effect is effectively modeled through a chiral electrodynamics formulation that introduces anisotropy via parity breaking. Our analysis shows that self-consistent LCP modes become increasingly unstable as the birefringence parameter grows, but their stability is restored with rising temperature. Furthermore, by evaluating the transverse dielectric permittivity, we demonstrate that the plasma response for the LCP mode acquires an antiscreening contribution induced by the birefringence parameter, which competes with the standard thermal screening. In contrast, the response of the RCP mode is reinforced by the birefringence parameter, leading to enhanced screening.",
+  "authors": [
+    "Carlisson Miller",
+    "Filipe S. Ribeiro",
+    "Manoel M. Ferreira"
+  ],
+  "published": "2026-12-15T17:41:58Z",
+  "updated": "2026-12-15T17:41:58Z",
+  "categories": [
+    "physics.plasm-ph",
+    "hep-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

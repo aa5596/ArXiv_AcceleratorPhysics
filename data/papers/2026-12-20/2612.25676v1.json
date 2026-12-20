@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.25676v1",
+  "url": "https://arxiv.org/abs/2612.25676v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.25676v1.pdf",
+  "title": "Viscoelastic description of Langmuir mode and its negative dispersion in one-component plasma",
+  "abstract": "A viscoelastic approach that describes the long-wavelength dispersion of the Langmuir mode in the classical one-component plasma (OCP) is presented. The main objective of this simple approach is to correctly capture the onset of negative dispersion at the crossover between ideal plasma (gas-like) and strongly coupled plasma (liquid-like) dynamics. In this regime, known as the Frenkel crossover, the bulk and shear relaxation times are comparable with the oscillation period, and neither purely viscous nor elastic responses are appropriate. The proposed viscoelastic approach predicts the onset of negative dispersion with remarkable precision. Its accuracy in weak- and strong-coupling regimes, advantage over previous approaches, and potential relevance to other fluids are briefly discussed.",
+  "authors": [
+    "Sergey Khrapak"
+  ],
+  "published": "2026-12-16T00:29:06Z",
+  "updated": "2026-12-16T00:29:06Z",
+  "categories": [
+    "physics.plasm-ph",
+    "cond-mat.soft"
+  ],
+  "primary_category": "physics.plasm-ph",
+  "doi": "10.1103/t668-ytw2"
+}

@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2605.25270v2",
+  "url": "https://arxiv.org/abs/2605.25270v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.25270v2.pdf",
+  "title": "Thermal PBE in Warm Dense Matter: Relevance and Accuracy",
+  "abstract": "Conditional-probability density-functional theory (CP-DFT) has recently been used to derive the temperature dependence of the Perdew--Burke--Ernzerhof (PBE) generalized gradient approximation (GGA) for the exchange--correlation (XC) free energy. We implement and assess thermal PBE (tPBE) within finite-temperature Kohn--Sham density functional theory calculations of warm dense hydrogen. Comparisons with the local density approximation (LDA), PBE, and thermal LDA quantify the effects of explicit thermal XC contributions on free energies, forces, pressures, and real-space electronic quantities. At $r_s=4$ and $θ=1$, thermal PBE yields a modest but systematic reduction in the electronic-density deviation from PIMC, while at the higher densities examined PBE and thermal PBE perform comparably. Thermal PBE also improves the pressure agreement with path integral Monte Carlo (PIMC) reference data. Across 66 PBE/tPBE production-calculation pairs matched by $r_s$ and temperature, the available timings indicate comparable end-to-end computational cost. These results demonstrate the practical utility of thermal PBE as a finite-temperature semilocal functional for warm dense hydrogen under the conditions investigated.",
+  "authors": [
+    "Kushal Ramakrishna",
+    "Mani Lokamani",
+    "Zhandos A. Moldabekov",
+    "Tobias Dornheim",
+    "Kieron Burke",
+    "Attila Cangi"
+  ],
+  "published": "2026-05-24T21:53:14Z",
+  "updated": "2026-12-15T20:49:43Z",
+  "categories": [
+    "cond-mat.mtrl-sci",
+    "physics.chem-ph",
+    "physics.plasm-ph"
+  ],
+  "primary_category": "cond-mat.mtrl-sci"
+}
