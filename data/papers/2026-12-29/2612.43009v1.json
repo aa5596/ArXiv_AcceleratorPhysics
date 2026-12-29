@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.43009v1",
+  "url": "https://arxiv.org/abs/2612.43009v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.43009v1.pdf",
+  "title": "Influence of wall geometry on vertical displacement events",
+  "abstract": "Vertical displacement events (VDEs) can generate significant halo currents and electromagnetic loads on tokamak structures. We investigate the influence of resistive-wall geometry on free-drift VDEs using nonlinear resistive-MHD simulations with NIMROD. Axisymmetric and three-dimensional simulations are performed for rounded-rectangular, semicircular, and D-shaped walls with approximately equal enclosed areas. The initial evolution of the plasma thermal energy and magnetic-axis position is similar for the three geometries. Differences become more apparent during the nonlinear phase, when non-axisymmetric perturbations accelerate thermal-energy loss, vertical displacement, and plasma-current decay. In the three-dimensional simulations, the plasma current decays to nearly zero at approximately 17, 19, and 24 ms for the semicircular, rounded-rectangular, and D-shaped walls, respectively. The semicircular wall experiences the largest halo-current and resultant-force peaks, reaching 253 kA and 3.825 kN. The corresponding peak forces for the rounded-rectangular and D-shaped walls are 0.879 and 1.709 kN. The rounded-rectangular wall has the smallest peak resultant force but the largest sampled vertical force-density perturbation. The corresponding sampled maximum for the D-shaped wall is approximately 31% lower, although non-axisymmetric activity persists for a longer period.",
+  "authors": [
+    "Jianliang Zheng",
+    "Ping Zhu",
+    "Haolong Li"
+  ],
+  "published": "2026-12-26T19:54:42Z",
+  "updated": "2026-12-26T19:54:42Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

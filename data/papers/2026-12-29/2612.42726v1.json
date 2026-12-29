@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.42726v1",
+  "url": "https://arxiv.org/abs/2612.42726v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.42726v1.pdf",
+  "title": "Drift-Wave Turbulence in Strongly Coupled Dusty Plasma",
+  "abstract": "Viscoelasticity gives a fluid a finite memory of its deformation and can modify coherent structures and turbulent fluctuations. Such memory is relevant to strongly coupled dusty plasmas, where the Generalized Hydrodynamic (GHD) model describes it through a Maxwell relaxation time $τ_m$. Screened vortices, which arise when the potential vorticity $ξ=ω-λ^{2}φ$ replaces the vorticity, have so far been studied only in memoryless fluids. Here we study screening and memory together in a strongly coupled dusty plasma. We solve the two-dimensional GHD equations with the screening term by a pseudo-spectral method, validated against the Burgers and Navier--Stokes equations, and we vary $τ_m$ and $λ$. Without screening, increasing $τ_m$ turns smooth vortices into vortices with spiral arms and then into a flow dominated by radiating transverse shear waves, with phase speed. A linear stability analysis of a sheared equilibrium traces these waves to a memory-induced elastic instability that is distinct from inertial instabilities and does not need a large Reynolds number. When screening is added, the memory-driven pattern of $ξ$ survives, while the energy falls by orders of magnitude, as a simple estimate predicts, and the energy spectrum steepens. For $τ_m \\gtrsim5$ the structure functions oscillate even when screening is negligible, so oscillations alone cannot be taken as a sign of vortex order once memory is present. These results show how memory and screening shape turbulence in strongly coupled dusty plasmas, and they may also apply to other complex fluids with a finite stress-memory time.",
+  "authors": [
+    "Sandesh Darjee",
+    "Rupak Mukherjee",
+    "Akanksha Gupta"
+  ],
+  "published": "2026-12-26T11:05:42Z",
+  "updated": "2026-12-26T11:05:42Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.42294v1",
+  "url": "https://arxiv.org/abs/2612.42294v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.42294v1.pdf",
+  "title": "Closed-form transport cross sections from partial Rutherford scattering and their molecular-dynamics test in the one-component plasma",
+  "abstract": "The usual cutoffs at small and large impact parameters fix the Coulomb logarithm of plasma transport theory only up to an additive constant. We derive transport cross sections from partial Rutherford scattering: two particles follow the unscreened Coulomb orbit only while their separation is smaller than a distance $r_c$, and the rest of the trajectory is treated as a screened, small-angle deflection. The inner parts of the momentum- and stress-transfer cross sections follow in closed form, and the far field outside $r_c$ adds a term that depends only on the ratio of $r_c$ to the Debye length. At weak coupling the resulting Coulomb logarithm does not depend on $r_c$ and reduces to the known result for the Debye potential, including the constant. We test the model with molecular-dynamics (MD) simulations of the one-component plasma. With $r_c$ equal to the Wigner--Seitz radius and no fitted parameter, the model overestimates the self-diffusion coefficient $D$ by 5--9\\% for coupling parameters $0.01\\leΓ\\le3.2$. In MD, $D$ and the kinetic shear viscosity $η_{kk}$ require effective Coulomb logarithms that differ by 10--24\\%, which no single logarithm provides. The model obtains both from one scattering angle. At the four values of $Γ$ between 0.05 and 0.8 at which both were measured, its ratio $η_{kk}/(ρD)$, where $ρ$ is the mass density, agrees with MD to within 1.5\\% and lies well below the Landau value. The remaining error is thus common to $D$ and $η_{kk}$, as expected if the logarithm is too small overall. At weak coupling dynamic screening explains this error: when the Lenard--Balescu correction is added to the outer part, $D$ agrees with MD to within 1\\% at three values of $Γ$ between 0.02 and 0.05. The closed forms can be used directly in Monte Carlo collision and hydrodynamic models of moderately coupled plasmas.",
+  "authors": [
+    "Jawon Jo",
+    "Min Uk Lee",
+    "Jeong-Young Ji"
+  ],
+  "published": "2026-12-25T17:22:03Z",
+  "updated": "2026-12-25T17:22:03Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

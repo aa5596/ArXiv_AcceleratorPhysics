@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.24432v2",
+  "url": "https://arxiv.org/abs/2612.24432v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.24432v2.pdf",
+  "title": "Persistent failure of learned Hamiltonian surrogates at Krein resonances",
+  "abstract": "Near a semisimple sum resonance, learned symplectic maps can falsely predict spectral instability. Isotropic Gaussian errors of scale $σ_\\varphi$ give $P(δ)\\simeq e^{-π^2δ^2/(2σ_\\varphi^2)}/\\sqrt{2}$ at detuning $δ$. More data narrow the band, not the peak; isolated difference lines stay protected. Time-reversible separable models and shallow networks can miss one coupling quadrature. For a 100:1 flat beam, a Fisher fit on $\\mathrm{Sp}(4)$ predicts a peak of 0.194 and higher detection power than matched shrinkage. CERN SPS data test the error model off resonance.",
+  "authors": [
+    "Qing Luo"
+  ],
+  "published": "2026-12-15T13:06:53Z",
+  "updated": "2026-12-25T14:09:10Z",
+  "categories": [
+    "physics.acc-ph",
+    "nlin.CD"
+  ],
+  "primary_category": "physics.acc-ph"
+}

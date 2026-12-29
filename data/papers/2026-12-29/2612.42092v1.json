@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2612.42092v1",
+  "url": "https://arxiv.org/abs/2612.42092v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.42092v1.pdf",
+  "title": "FIRE: Physics-Informed Inference of Fokker-Planck Transport Coefficients for Outer Radiation Belt Electrons from Van Allen Probes Observations",
+  "abstract": "Relativistic electrons in the outer radiation belt are shaped by radial transport, local acceleration, and loss, observed only through their net effect on the flux. We present FIRE (Fokker-Planck Inference of Radiation-belt Electrons), a physics-informed neural network, conditioned on the solar wind and geomagnetic state, that reconstructs the electron flux from 0.24 to 4.2 MeV over 2014 to 2016 as a function of L-shell, local time, pitch angle, energy, and time from the Van Allen Probes, and returns the fields of the Fokker-Planck equation: three diffusion coefficients, a source rate, and a lifetime. It reproduces the assimilated relativistic fluxes with prediction efficiencies of 0.94 to 0.97 and a withheld channel with 0.89, and follows GOES fluxes at geosynchronous orbit, outside its domain, with dayside correlations of 0.73 to 0.89. In the September 2014 storm, a dropout and a recovery in a high-speed stream, the radial diffusion coefficient and the lifetime remain at their priors, the source is not used, and energy diffusion feeds the recovery at ten times the rate of radial transport, a partition set by the fields left free, not a measurement of local acceleration. The reconstructed phase space density develops an internal maximum at $L^{*} \\approx 5.2$ during the recovery, as observed. The inferred radial diffusion coefficient matches in level that derived from ground magnetometer power, and follows that of a global magnetohydrodynamic simulation across two shocks but not during the stream. The flux alone does not determine the transport coefficients; that requires wave and precipitation measurements.",
+  "authors": [
+    "Luis Eduardo Antunes Vieira",
+    "José Paulo Marchezi",
+    "Ligia Alves da Silva",
+    "Paulo Ricardo Jauer",
+    "Livia Ribeiro Alves",
+    "Marcos Vinicius Dias Silveira",
+    "Vitor M. Souza",
+    "Fernando L. Guarnieri",
+    "Paulo J. A. Simões",
+    "David B. Jess",
+    "Claudia Medeiros",
+    "Daniele da Silva F. Medeiros",
+    "Tiago M. Ferrer",
+    "Alisson Dal Lago",
+    "Hui Li",
+    "Ezequiel Echer",
+    "Franciele Carlesso",
+    "Adriany Rodrigues Barbosa",
+    "Ivana Yoshie Sumida",
+    "Bruno Fernandes Garcia",
+    "José Matheus Rocha",
+    "Idowu Raji"
+  ],
+  "published": "2026-12-25T12:15:23Z",
+  "updated": "2026-12-25T12:15:23Z",
+  "categories": [
+    "physics.space-ph",
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.space-ph"
+}

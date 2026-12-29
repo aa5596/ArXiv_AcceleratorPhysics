@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.42111v1",
+  "url": "https://arxiv.org/abs/2612.42111v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.42111v1.pdf",
+  "title": "Plasma wakefield acceleration driven by harmonically prebunched high-energy proton beams",
+  "abstract": "Self-modulated plasma wakefield acceleration driven by long proton beams offers a path to single-stage TeV-class energy gains for future compact lepton colliders. However, even with seeding, self-modulation causes severe proton loss and reduces the wake phase velocity during growth, while competing with the hosing instability. Here, we propose prebunching the entire proton beam at multiples of the plasma wavelength using an RF cavity followed by a magnetic chicane. For AWAKE parameters, this approach achieves nearly 100% current modulation within a $\\sim100$ m chicane. Theory and particle-in-cell simulations indicate that the resulting pulse train induces a strong initial wakefield that significantly increases the retention of effective drive protons as the beam evolves self-consistently. Consequently, the saturated accelerating field is doubled compared to seeding methods. Furthermore, the proposed scheme mitigates phase slippage by bypassing the instability stage. Three-dimensional simulations confirm drastically enhanced tolerance to initial hosing seeds.",
+  "authors": [
+    "Zhiyan Yang",
+    "Yuekai Chen",
+    "Qianyi Ma",
+    "Letian Liu",
+    "Zewei Xu",
+    "Kejin Han",
+    "Jie Liu",
+    "Jiancheng Yang",
+    "Guoxing Xia",
+    "Kedong Wang",
+    "Xinlu Xu",
+    "Xueqing Yan",
+    "Warren B. Mori"
+  ],
+  "published": "2026-12-25T12:54:27Z",
+  "updated": "2026-12-25T12:54:27Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

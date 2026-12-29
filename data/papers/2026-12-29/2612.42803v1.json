@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2612.42803v1",
+  "url": "https://arxiv.org/abs/2612.42803v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.42803v1.pdf",
+  "title": "From the Magnetosheath to L1: Identifying Magnetosonic Solitary Structures in the Solar Wind",
+  "abstract": "A multi-diagnostic framework for identifying magnetosonic (MS) solitary structures was recently developed and validated with Cluster II observations in the near-Earth magnetosheath. Here it is validated in solar-wind plasma, using single-spacecraft WIND data at L1 with thresholds adapted to the instruments and to solar-wind conditions. The test case is the sheath of the interplanetary coronal mass ejection (ICME) that drove the intense geomagnetic storm of 19-20 January 2026 (minimum Dst $-236$ nT). Just behind an oblique shock ($θ_{Bn} \\approx 65$-$70^\\circ$), in a window where the plasma $β$ is below unity, the framework identifies an aperiodic train of seven large-amplitude compressive pulses. Their localised wavelet power exceeds that of all 200 phase-randomised surrogates with the same spectrum and amplitude distribution ($p = 0.005$), so they are not reproduced by random-phase fluctuations, and four of them individually exceed the 95th percentile of the surrogate pulses. Four of the seven pulses compress the field along the local mean field, the field shows no coherent rotation, the spectrum steepens at ion scales, and both plasma spectra with a reliable anisotropy are mirror-stable. Applied in the same way, the framework rejects the upstream solar wind and the magnetic ejecta and finds few compressive pulses in two high-$β$ sheath windows; in a third, field-aligned compressions cannot be separated from mirror modes, so inside the sheath the plasma criterion decides the classification. The observations are consistent with MS solitary structures in an ICME sheath at L1 and indicate that the framework can be transferred to the solar wind. The pulse-scale density test could not be made with the 92-s plasma cadence, which motivates high-cadence, multi-point measurements on future heliospheric missions.",
+  "authors": [
+    "Murchana Khusroo",
+    "Barun Singh",
+    "Kalyan Shandilya"
+  ],
+  "published": "2026-12-26T13:42:19Z",
+  "updated": "2026-12-26T13:42:19Z",
+  "categories": [
+    "astro-ph.SR",
+    "astro-ph.EP",
+    "physics.plasm-ph"
+  ],
+  "primary_category": "astro-ph.SR"
+}

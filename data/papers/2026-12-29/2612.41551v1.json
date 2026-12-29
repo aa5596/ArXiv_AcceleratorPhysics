@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.41551v1",
+  "url": "https://arxiv.org/abs/2612.41551v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.41551v1.pdf",
+  "title": "Spin re-winding: Spin dressing technique applied to storage ring EDM method",
+  "abstract": "The application of spin dressing to storage-ring electric dipole moment (EDM) experiments, termed spin re-winding, is investigated. An oscillating magnetic field perpendicular to the main guide field is used to refocus spin motion while retaining sensitivity to the EDM. Numerical examples for deuterons at rest and in a magnetic storage ring illustrate the method. A measurement scheme employing bunches with opposite RF phases is proposed to suppress the ordinary vertical spin response while preserving the EDM contribution. The potential extension of spin coherence time and the associated beam-dynamics requirements are discussed. This report was originally prepared at Brookhaven National Laboratory in October 2007 and is reproduced with a December 2026 retrospective preface.",
+  "authors": [
+    "Yannis K. Semertzidis"
+  ],
+  "published": "2026-12-24T21:30:47Z",
+  "updated": "2026-12-24T21:30:47Z",
+  "categories": [
+    "physics.acc-ph",
+    "nucl-ex"
+  ],
+  "primary_category": "physics.acc-ph"
+}
