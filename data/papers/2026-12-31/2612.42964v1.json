@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.42964v1",
+  "url": "https://arxiv.org/abs/2612.42964v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.42964v1.pdf",
+  "title": "Feasibility study of HSR emittance transfer for higher EIC luminosity via a third-order resonance",
+  "abstract": "A transverse emittance ratio of $ε_x : ε_y \\approx 11:1$ is part of the high luminosity design of the Electron-Ion Collider (EIC), which may not be available during the early stages of operation because lack of electron cooling. Alternatively, we investigate two eittance transfer methods, which the maximum of transverse emittance ratio can reach $ε_x : ε_y \\approx 4:1$, by redistributing transverse emittance in the 275~GeV Hadron Storage Ring (HSR) via element-by-element tracking in \\texttt{Xsuite}. Both simulations start with equal horizontal and vertical normalized rms emittances of $2.50~μ\\mathrm{m\\,rad}$. In the first scheme, ten skew sextupoles provide a steady drive while quadrupoles sweep the tunes through a third-order difference resonance $2q_x-q_y=0$. For a skew sextupole current of $15.0$~A and a crossing time of $176$~ms, the horizontal-to-vertical emittance ratio is $ ε_x : ε_y = 3.57{:}1$. In the second scheme, the betatron tunes remain fixed while the frequency of a dedicated AC skew sextupole sweeps and the emittance ratio reaches $ε_x : ε_y = 3.76{:}1$.",
+  "authors": [
+    "Xiaofeng Gu",
+    "Alexei Blednykh",
+    "Alexei Fedotov",
+    "Sergei Sleckskiy"
+  ],
+  "published": "2026-12-26T17:59:50Z",
+  "updated": "2026-12-26T17:59:50Z",
+  "categories": [
+    "physics.acc-ph"
+  ],
+  "primary_category": "physics.acc-ph"
+}

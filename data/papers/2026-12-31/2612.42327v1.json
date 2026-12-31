@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.42327v1",
+  "url": "https://arxiv.org/abs/2612.42327v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.42327v1.pdf",
+  "title": "Thresholds of longitudinal coupled-bunch instabilities in double-harmonic rf systems",
+  "abstract": "Longitudinal coupled-bunch instabilities (CBI) limit the achievable beam intensity in many synchrotrons. Double-harmonic rf (DHRF) systems stabilize the beam by increasing the synchrotron frequency spread, but they can also degrade stability. To gain a broader understanding of CBI and to identify rf settings that allow higher beam intensities, we study their thresholds in single-harmonic rf (SHRF) and DHRF systems with the Lebedev equation and the stability diagram (SD) method. For this purpose, we re-derive the threshold condition for an arbitrary narrowband impedance and introduce a finite growth rate, which regularizes otherwise diverging SDs. With analytical approximations, we show that, for short bunches, the ratio of DHRF and SHRF thresholds moves between two limits depending on the growth rate. Furthermore, a parameter scan including more than 100,000 SDs reveals general regimes in which DHRF systems improve or degrade the beam stability. These regimes are largely determined by the derivative of the synchrotron frequency with respect to the oscillation energy at the amplitude where the instability occurs, rather than by the overall spread. We validate the SD method and our findings with macroparticle simulations, which confirm the predicted relation between intensity and growth rate for a broad range of beam and rf parameters. Finally, beam measurements at the CERN Super Proton Synchrotron for different rf settings and bunch lengths agree well with the predictions, revealing both improved and degraded stability.",
+  "authors": [
+    "R. Heine",
+    "I. Karpov",
+    "W. Keusgen"
+  ],
+  "published": "2026-12-25T18:35:48Z",
+  "updated": "2026-12-25T18:35:48Z",
+  "categories": [
+    "physics.acc-ph"
+  ],
+  "primary_category": "physics.acc-ph"
+}

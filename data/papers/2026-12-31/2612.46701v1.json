@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.46701v1",
+  "url": "https://arxiv.org/abs/2612.46701v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.46701v1.pdf",
+  "title": "Mode-locked hard x-ray pulse trains via energy-selective amplification in a self-seeded free-electron laser",
+  "abstract": "We propose a scheme for generating mode-locked hard x-ray pulse trains through energy-selective amplification in a self-seeded free-electron laser (FEL). Periodic energy modulation after the first undulator exploits the energy dependence of the FEL resonance to selectively amplify a common narrowband x-ray seed in regularly spaced electron slices.Three-dimensional time-dependent simulations based on the electron beam parameters of the Shanghai high repetition rate XFEL and extreme light facility yield pulse trains near 12.4 keV, with the strongest pulse reaching a peak power of 8.0 GW and a full width at half maximum of 172 as. The resulting pulse train exhibits a mean pulse spacing of 2.68 fs and a well-resolved frequency-comb structure with a mean spectral line spacing of 1.552 eV. The nearly constant phase differences between adjacent spectral modes provide further evidence for mode locking. Statistical analysis reveals reproducible spectral structures and temporal periodicity despite substantial seed power fluctuations. The proposed scheme offers an alternative route toward high-power hard x-ray frequency combs at FEL facilities with self-seeding configurations, opening new opportunities for coherent x-ray spectroscopy and attosecond science.",
+  "authors": [
+    "Xiaodan Liu",
+    "Hanxiang Yang",
+    "Nanshun Huang",
+    "Haiyang Li",
+    "Kai Li",
+    "Guanglei Wang",
+    "Eduard Prat",
+    "Sven Reiche",
+    "Jinqing Yu",
+    "Haixiao Deng"
+  ],
+  "published": "2026-12-29T14:33:44Z",
+  "updated": "2026-12-29T14:33:44Z",
+  "categories": [
+    "physics.acc-ph"
+  ],
+  "primary_category": "physics.acc-ph"
+}

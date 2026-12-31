@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.42005v1",
+  "url": "https://arxiv.org/abs/2612.42005v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.42005v1.pdf",
+  "title": "Single-Cycle Zeptosecond X-Ray Pulse Trains from Free-Electron-Laser Microbunches",
+  "abstract": "Free-electron-laser (FEL) microbunches naturally have the subattosecond structure needed to probe and control inner-shell dynamics, but slippage merges their radiation into a continuous carrier. We propose using microbunches as independent radiation sources. In a single-period undulator, they emit phase-locked single-cycle zeptosecond X-ray pulses, which an alternating-period undulator amplifies coherently at all harmonics without slippage broadening. Existing FELs need only a short afterburner. Simulations give 656-zs, 1.95-GW pulses every 2.84~as and a keV-spaced harmonic comb.",
+  "authors": [
+    "Jinke Xiong",
+    "Cheng Yu",
+    "Hanghua Xu",
+    "Chao Feng",
+    "Zhentang Zhao"
+  ],
+  "published": "2026-12-25T09:52:14Z",
+  "updated": "2026-12-25T09:52:14Z",
+  "categories": [
+    "physics.optics",
+    "physics.acc-ph"
+  ],
+  "primary_category": "physics.optics"
+}

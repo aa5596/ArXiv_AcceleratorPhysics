@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.45460v1",
+  "url": "https://arxiv.org/abs/2612.45460v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.45460v1.pdf",
+  "title": "Modeling Weak-Strong Beam-Beam Maps with Scaled Symplectic Neural Networks",
+  "abstract": "Weak-Strong (WS) Beam-Beam Simulations are essential for single particle dynamics and beam stability analysis in modern colliders such as the Electron Ion Collider (EIC) in order to minimize luminosity degradation. Conventional methods for WS tracking, including Hirata synchro-betatron map, are useful for providing 6D symplectic beam-beam simulations. Recently, Symplectic Neural Networks (SympNets) have provided a framework for learning symplectic maps, and Beam-Beam Simulations can benefit from surrogate modeling in potential speed up and in better understanding these maps. However, the highly nonlinear WS map and disparate characteristic scales of phase-space coordinates in beam-beam data make training the map difficult to achieve a reasonable accuracy. In this paper, we enhance existing ridge-based SympNets (R-SympNets) by incorporating multiple scaling parameters into the SympNet architecture. We demonstrate the learned scaled R-SympNet model improves the standard R-SympNet model when compared to conventional WS tracking. This is evaluated through Frequency Map Analysis (FMA) and Emittance evolution although the model shows discrepancies in long-term emittance, especially in the vertical plane. The scaled R-SympNet is also shown to learn phase-space trajectories and resonance islands of more complex beam-beam maps, provided the linear beam-beam tune shift is accounted for. These evaluations assess the capability of scaled R-SympNets to reproduce the nonlinear dynamics and provide a foundation for future modeling of beam-beam maps.",
+  "authors": [
+    "William Fung",
+    "Yue Hao",
+    "Derong Xu",
+    "Yi-Kai Kan"
+  ],
+  "published": "2026-12-28T19:16:24Z",
+  "updated": "2026-12-28T19:16:24Z",
+  "categories": [
+    "physics.acc-ph"
+  ],
+  "primary_category": "physics.acc-ph"
+}

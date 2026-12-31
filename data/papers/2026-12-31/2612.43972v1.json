@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.43972v1",
+  "url": "https://arxiv.org/abs/2612.43972v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.43972v1.pdf",
+  "title": "A new route to verifying Strong-Field QED",
+  "abstract": "Strong-field quantum electrodynamics (QED) predicts that the quantum vacuum behaves as a nonlinear optical medium under extremely intense electromagnetic fields. These predictions remain only partially verified. Nonlinear Compton scattering has been observed in electron-laser collisions, but vacuum birefringence has not yet been measured with real photons, and nonperturbative pair creation remains untested. The signals are exceedingly weak, and in present experiments the shot-to-shot uncertainty of the field experienced by the probe often exceeds the quantum effect being tested. Verification therefore requires not only higher intensity but also an interaction environment in which measurements can be compared with the QED prediction and distinguished from the classical one with quantified significance. We propose such a route based on structured relativistic plasmas that optimise the effective interaction length, phase coherence and field stability. Starting from a unified Maxwell-plasma-Heisenberg-Euler action, we derive the interaction geometry that allows a QED phase to accumulate coherently, the gain from plasma guiding, the phase-matching and Floquet mode-coupling conditions in periodically structured channels, a bound on the classical plasma background, and a verification figure of merit that includes the shot-to-shot spread of the quantum nonlinearity parameter. We outline a staged roadmap from plasma-wakefield facilities such as SPARC_LAB at INFN-LNF, EuPRAXIA@SPARC_LAB, AWAKE and FACET-II, through high-power laser laboratories such as CLPU, to multi-petawatt facilities such as ELI, Apollon and SEL, connected to dedicated experiments such as E-320, LUXE and HIBEF, and ultimately to future exawatt systems capable of probing the nonlinear quantum vacuum directly.",
+  "authors": [
+    "Mostafa Behtouei"
+  ],
+  "published": "2026-12-27T21:16:45Z",
+  "updated": "2026-12-27T21:16:45Z",
+  "categories": [
+    "physics.acc-ph",
+    "hep-ph",
+    "physics.plasm-ph",
+    "quant-ph"
+  ],
+  "primary_category": "physics.acc-ph"
+}

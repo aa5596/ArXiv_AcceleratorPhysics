@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.48241v1",
+  "url": "https://arxiv.org/abs/2612.48241v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.48241v1.pdf",
+  "title": "All-optical control of betatron radiation and electron dynamics with a weak Laguerre-Gaussian pulse in laser wakefield acceleration",
+  "abstract": "Controlling transverse wakefields and electron dynamics is essential for tailoring betatron radiation in laser wakefield acceleration.Using quasi-three-dimensional particle-in-cell simulations, we investigate the coherent superposition of a weak Laguerre--Gaussian (LG) pulse and an intense Gaussian driver that accounts for more than 99% of the sum of the individual peak intensities. The resulting transverse intensity asymmetry drives directional plasma-bubble drift, promoting off-axis electron injection and larger betatron oscillations. The drift can enhance the photon yield and total radiated energy by factors of 1.51 and 2.74, respectively, while nearly doubling the critical photon energy relative to the pure-Gaussian case. And rotating the LG field enables directional control of the betatron radiation angular distribution. In the presence of net optical OAM, the transverse intensity pattern rotates during propagation. When directional bubble drift is suppressed for m>1, this rotation is accompanied by azimuthal modulation of the transverse electron momenta and the formation of intertwined electron beamlets. These results suggest an all-optical approach to tailoring electron-beam structure and betatron radiation from compact X-ray sources.",
+  "authors": [
+    "Qiaokai Chen",
+    "Jia Wang",
+    "Song Li",
+    "Gaojie Zeng",
+    "Hai Jiang",
+    "Kangnan Jiang",
+    "Hao Wang",
+    "Shixia Luan",
+    "Ke Feng",
+    "Wentao Wang"
+  ],
+  "published": "2026-12-30T11:14:45Z",
+  "updated": "2026-12-30T11:14:45Z",
+  "categories": [
+    "physics.acc-ph",
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.acc-ph"
+}
