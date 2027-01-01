@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2504.04288v2",
+  "url": "https://arxiv.org/abs/2504.04288v2",
+  "pdf_url": "https://arxiv.org/pdf/2504.04288v2.pdf",
+  "title": "Phase-Matched Harmonic Generation in Strongly Magnetized Plasma",
+  "abstract": "Harmonic generation in underdense spatially homogeneous plasma is generally expected to be inefficient: in an unmagnetized uniform plasma the fundamental and its harmonics cannot be phase-matched, resulting in third-harmonic generation efficiencies of no more than $10^{-5}$. Here, we describe how a strong uniform magnetic field allows phase-matched harmonic generation in constant-density plasma. We derive phase-matching relations for Type I and Type II second-, third-, and fourth-harmonic generation, and confirm these relations with particle-in-cell simulations. These simulations show that for weakly relativistic femtosecond pulses the efficiencies of second-, third-, and fourth-harmonic generation can reach at least 70%, 14%, and 2% respectively. Additionally, if driven by a two-color beam, third harmonic generation is found to be over 70% efficient and fourth harmonic generation is found to be over 30% efficient.",
+  "authors": [
+    "S. Cao",
+    "M. R. Edwards"
+  ],
+  "published": "2025-04-05T21:52:41Z",
+  "updated": "2026-12-31T17:08:50Z",
+  "categories": [
+    "physics.plasm-ph",
+    "physics.optics"
+  ],
+  "primary_category": "physics.plasm-ph",
+  "doi": "10.1103/6qnr-tm78"
+}

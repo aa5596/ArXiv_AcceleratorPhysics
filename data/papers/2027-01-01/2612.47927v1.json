@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2612.47927v1",
+  "url": "https://arxiv.org/abs/2612.47927v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.47927v1.pdf",
+  "title": "Compact Self-Collimated Proton Sources from Double-Layer Plasma Driven by Multi-Petawatt Laser",
+  "abstract": "Laser-driven collimated proton acceleration is attracting growing interest for compact proton accelerators, yet simple and efficient generation of highly collimated, high-energy proton beams remains a long-standing challenge. Here, by irradiating a double-layer target consisting of a 10s um near-critical-density plasma backed by a 100 nm solid-density foil with a femtosecond petawatt laser, we directly produce an energy-selected collimated proton source with a half-divergence angle as low as 0.85 degrees, corresponding to an estimated transverse normalized emittance of 0.008 mm mrad. The collimated beam reaches up to 40 MeV with a total charge of 2.2 nC. Multidimensional kinetic simulations and theoretical calculations confirm that the relativistic electron beam confines protons primarily via the radial electric field of the transition radiation, which reaches 9 TV/m and enables ultracompact collimated proton acceleration within 10 um. Precise matching between the initial proton positions and the spatiotemporal distribution and magnitude of the rear-surface field is key to achieving adaptive optimal collimation. These findings not only fully reveal the mechanism underlying transition-radiation-mediated collimated proton acceleration, but also establish a solid foundation for future low-cost, compact laser proton accelerators.",
+  "authors": [
+    "Chengyu Qin",
+    "Hui Zhang",
+    "Yingzi Dai",
+    "Lue Wang",
+    "Bowen Zhang",
+    "Lianghong Yu",
+    "Yanqi Liu",
+    "Xingyan Liu",
+    "Dirui Xu",
+    "Bingnan Shi",
+    "Zongxin Zhang",
+    "Cheng Wang",
+    "Yi Xu",
+    "Xiaoyan Liang",
+    "Yuxin Leng",
+    "Baifei Shen",
+    "Liangliang Ji",
+    "Ruxin Li"
+  ],
+  "published": "2026-12-30T07:35:46Z",
+  "updated": "2026-12-30T07:35:46Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

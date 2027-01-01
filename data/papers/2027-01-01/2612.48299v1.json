@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2612.48299v1",
+  "url": "https://arxiv.org/abs/2612.48299v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.48299v1.pdf",
+  "title": "PICSP3D: a parallel three-dimensional electrostatic particle-in-cell code for plasma-object interaction",
+  "abstract": "We present PICSP3D, an open-source, non-relativistic electrostatic particle-in-cell code in three spatial dimensions with three velocity components (3D3V) for low-pressure plasmas interacting with conducting objects of arbitrary shape, such as spacecraft, probes, dust grains and electrodes. Its distinctive feature is that objects taken directly from computer-aided design (CAD) are embedded in a uniform Cartesian grid: their surfaces enter the Poisson equation through second-order Shortley-Weller cut-cell stencils instead of a first-order staircase, so that no body-fitted mesh has to be generated and the particle work stays simple and cheap to parallelise. Objects are built from analytic primitives by constructive solid geometry or imported as triangle meshes (STL) exported from CAD software; generalised winding numbers make the inside-outside test robust to overlapping shells and small gaps. Floating conductors charge self-consistently through a capacitance-matrix method that keeps a single Poisson solve per step, and the Poisson equation is solved with a conjugate gradient (CG) method preconditioned by geometric multigrid. The code also provides the Boris pusher in uniform and spatially varying magnetic fields, secondary emission, photoemission with self-shadowing, Monte Carlo collisions with a neutral background and binary Coulomb collisions, and it is parallelised with MPI across grid subdomains and OpenMP threads within each subdomain. We describe the algorithms and the software, verify the code against analytic results and theory in a test suite and sixteen documented examples, from the Poisson solver to Langmuir probe characteristics, ion mobility and Coulomb relaxation, and report strong- and weak-scaling measurements on a 72-core shared-memory node.",
+  "authors": [
+    "Sayan Adhikari",
+    "Rakesh Moulick",
+    "Rinku Mishra"
+  ],
+  "published": "2026-12-30T11:49:07Z",
+  "updated": "2026-12-30T11:49:07Z",
+  "categories": [
+    "physics.plasm-ph",
+    "physics.comp-ph",
+    "physics.space-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

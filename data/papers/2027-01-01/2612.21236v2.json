@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.21236v2",
+  "url": "https://arxiv.org/abs/2612.21236v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.21236v2.pdf",
+  "title": "Striking similarity of the helical transition layer of interplanetary quasi-parallel shocks",
+  "abstract": "Collisionless shocks are ubiquitous in space plasmas. Magnetized shocks are characterized by the magnetic profile of the transition region. It is widely believed that quasi-parallel shock transitions are amorphous without specific common features, in contrast with quasi-perpendicular shocks always having a sharp magnetic ramp. Here, we show that the transition regions of interplanetary quasi-parallel shocks consist of several rotations of a large tangential magnetic field confined within a narrow region. This helical structure emerges as a common feature of quasi-parallel shocks, replacing the ramp of quasi-perpendicular shocks.",
+  "authors": [
+    "Michal Golan",
+    "Michael Gedalin"
+  ],
+  "published": "2026-12-13T23:14:34Z",
+  "updated": "2026-12-30T13:49:33Z",
+  "categories": [
+    "astro-ph.SR",
+    "physics.plasm-ph",
+    "physics.space-ph"
+  ],
+  "primary_category": "astro-ph.SR"
+}

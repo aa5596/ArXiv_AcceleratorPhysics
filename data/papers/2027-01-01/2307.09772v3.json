@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2307.09772v3",
+  "url": "https://arxiv.org/abs/2307.09772v3",
+  "pdf_url": "https://arxiv.org/pdf/2307.09772v3.pdf",
+  "title": "Normal mode analysis of fluid discontinuities: numerical method and application to magnetohydrodynamics",
+  "abstract": "Fluid discontinuities, such as shock fronts and vortex sheets, can reflect waves and become unstable to corrugation. Analytical calculations of these phenomena are tractable in the simplest cases only, while their numerical simulations are biased by truncation errors inherent to discretization schemes. The author lays down a computational framework to study the coupling of normal modes (plane linear waves) through discontinuities satisfying arbitrary conservation laws, as is relevant to a variety of fluid mechanical problems. A systematic method is provided to solve these problems numerically, along with a series of validation cases. As a demonstration, it is applied to magnetohydrodynamic shocks and shear layers to exactly recover their linear stability properties. The straightforward inclusion of nonideal (dispersive, dissipative) effects notably opens a route to investigate how these phenomena are altered in weakly ionized plasmas.",
+  "authors": [
+    "William Béthune"
+  ],
+  "published": "2023-07-19T06:18:20Z",
+  "updated": "2026-12-28T11:14:40Z",
+  "categories": [
+    "physics.plasm-ph",
+    "astro-ph.GA",
+    "physics.comp-ph",
+    "physics.flu-dyn"
+  ],
+  "primary_category": "physics.plasm-ph",
+  "doi": "10.1063/5.0160022"
+}

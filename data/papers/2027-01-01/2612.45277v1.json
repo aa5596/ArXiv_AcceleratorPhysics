@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.45277v1",
+  "url": "https://arxiv.org/abs/2612.45277v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.45277v1.pdf",
+  "title": "Scattered wave functions for nonperturbative pair production in multidimensional backgrounds, on the light front, beyond plane waves",
+  "abstract": "We show how to calculate the probability of nonperturbative pair production in electromagnetic background fields that depend on more than one spacetime coordinate, $F_{μν}(t,x,y,z)$, by solving the Dirac equation in lightfront coordinates, $x^\\pm=t\\pm z$. We begin with spontaneous (Schwinger) pair production, but the main motivation is to treat high-energy particles passing through the background field, leading e.g. to stimulated (nonlinear Breit-Wheeler) pair production. To zeroth order in a high-energy expansion, one can use Volkov solutions to the Dirac equation in a background plane wave, $F_{μν}(t+z)$. Our approach allows one to go beyond this plane-wave approximation.",
+  "authors": [
+    "Greger Torgrimsson"
+  ],
+  "published": "2026-12-28T18:04:49Z",
+  "updated": "2026-12-28T18:04:49Z",
+  "categories": [
+    "hep-ph",
+    "physics.plasm-ph"
+  ],
+  "primary_category": "hep-ph"
+}

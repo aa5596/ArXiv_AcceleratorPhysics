@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.44345v1",
+  "url": "https://arxiv.org/abs/2612.44345v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.44345v1.pdf",
+  "title": "Interpretation and practical resolution of numerical problem in MHD linear response analyses of tokamak plasmas using RESTOK code",
+  "abstract": "A numerical code RESTOK (RESponse and STability of TOKamak plasmas) has been developed for computing ideal and resistive magnetohydrodynamics (MHD) linear stability and linear response of tokamak plasmas. The formulation and numerical methods adopted in RESTOK are described. It is pointed out that a static magnetic perturbation causes singularity of the matrix to be inverted in the plasma response calculation, although such static magnetic perturbations have been often applied in experiments. Moreover, it is shown that the response fields oscillates rapidly in minor radius if the applied magnetic perturbation is taken to be slightly damping for avoiding the singularity. A toy model for the plasma response problem is introduced, and analyzed using Laplace transform to interpret the problem; The matrix to be inverted becomes singular not only for the static magnetic perturbation but also for any frequency coinciding a frequency in the Alfvén spectra. The practical resolution for this numerical problem is found to give the magnetic perturbation at the unstable side of the complex frequency plane where no resonance occurs for stable plasmas. Some examples of the response analyses based on the resolution are presented, which show good agreement with the existing well-verified code and the theory.",
+  "authors": [
+    "M. Furukawa",
+    "N. Aiba"
+  ],
+  "published": "2026-12-28T06:49:18Z",
+  "updated": "2026-12-28T06:49:18Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

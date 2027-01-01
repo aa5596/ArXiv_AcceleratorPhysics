@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2512.19768v3",
+  "url": "https://arxiv.org/abs/2512.19768v3",
+  "pdf_url": "https://arxiv.org/pdf/2512.19768v3.pdf",
+  "title": "An ad hoc dynamical-time framework for the dynamics of charged particles",
+  "abstract": "We present a dynamical framework for modeling the motion of charged particles in arbitrary electromagnetic fields, in which the time coordinate is treated as a dynamical variable on an equal footing with the spatial coordinates. The equations are formulated without invoking the Lorentz factor, avoiding numerical instabilities in the ultrarelativistic regime while providing a unified description of massive and massless particles. In the presence of electric fields, the time coordinate evolves nonuniformly with respect to the evolution parameter, providing an intrinsic adaptive-like resolution in time and yielding longer integration intervals and improved accuracy relative to uniform-time formulations. The method is illustrated with three case studies: a uniform electromagnetic field, an elliptically polarized wave in a magnetic background, and a dipolar magnetic field. We introduce a velocity-space representation that clarifies asymptotic dynamics, reveals periodic and quasiperiodic regimes, and shows that the ultrarelativistic limit of massive particles converges to the massless case.",
+  "authors": [
+    "Zui Oporto",
+    "Gonzalo Marcelo Ramírez-Ávila"
+  ],
+  "published": "2025-12-22T02:59:12Z",
+  "updated": "2026-12-28T04:38:26Z",
+  "categories": [
+    "physics.class-ph",
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.class-ph",
+  "doi": "10.1016/j.physleta.2026.132425"
+}

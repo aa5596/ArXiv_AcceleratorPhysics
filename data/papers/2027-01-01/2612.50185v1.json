@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2612.50185v1",
+  "url": "https://arxiv.org/abs/2612.50185v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.50185v1.pdf",
+  "title": "ERIKA: Emulating Retarding-field-energy-analyser Ion Kinetic-transport in Argon-gas",
+  "abstract": "Retarding field energy analysers (RFEA) are used to measure the energy distribution of the ions impinging on an electrode. The ion energy distribution function (IEDF) is derived from the first derivative of the collector current. In this work a one-dimensional simulation is used to verify whether the derived IEDF represents the actual IEDF at the electrode. Argon ions are followed across a radio-frequency plasma sheath and through the grids of an ideal RFEA, including elastic and charge exchange collisions with the background gas, for pressures up to 10 Pa and radio-frequencies from 2 to 27.12 MHz. The peaks of the derived IEDF appear at the same energies as in the actual IEDF. However, from approximately 2 Pa the derived IEDF underestimates the low-energy part, mainly below approximately 50 eV, and this is not corrected with a calibration of the total ion current. The error is caused by collisions inside the RFEA, and it increases with the pressure and with the distance between the grids. The fraction of ions that is not lost by collisions decreases exponentially with pressure, to 0.54 and 0.37 at 10 Pa for an RFEA with a length of 1.0 and 1.8 mm, respectively. The ion space charge inside the RFEA is negligible at a plasma density of $10^{16}$ m$^{-3}$ at the sheath edge, and it becomes important between $10^{17}$ and $10^{19}$ m$^{-3}$, depending on the sheath voltage and the distance between the grids.",
+  "authors": [
+    "Felipe Soberon"
+  ],
+  "published": "2026-12-31T10:18:36Z",
+  "updated": "2026-12-31T10:18:36Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

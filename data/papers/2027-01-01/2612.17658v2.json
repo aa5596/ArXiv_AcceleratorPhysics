@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.17658v2",
+  "url": "https://arxiv.org/abs/2612.17658v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.17658v2.pdf",
+  "title": "Response of ion heating and transport to neutral beam energy at constant power in KSTAR FIRE mode",
+  "abstract": "Fast-ion-regulated enhancement (FIRE) mode in KSTAR sustains an ion internal transport barrier (ITB) with a large fraction of fast ions from neutral beam injection. To study how the ion temperature responds to the beam energy, the energy of two beam sources was varied between 58.5 and 78.2 keV at constant total power within one discharge. At high beam energy the ion temperature gradient inside the ITB became steeper, while the ion temperature outside the ITB foot became lower. The core ion temperature and the electron profiles changed little. Power balance analysis shows that the ion heat flux inside the ITB did not increase, which suggests that the steeper gradient resulted from lower ion heat transport and not from stronger heating. The $E\\times B$ shearing rate was also higher in the inner part of the steep gradient. The lower ion temperature outside the ITB foot is consistent with the lower ion heating, and a change in transport may also have contributed. These results suggest that the beam energy at constant power can change the ion temperature profile through transport as well as through heating.",
+  "authors": [
+    "Jinyong Chung",
+    "S. J. Park",
+    "S. C. Hong",
+    "Janghyeok Lee",
+    "H. Han",
+    "Yong-Su Na"
+  ],
+  "published": "2026-12-10T20:57:21Z",
+  "updated": "2026-12-28T16:25:57Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

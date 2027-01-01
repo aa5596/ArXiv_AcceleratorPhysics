@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2612.45662v1",
+  "url": "https://arxiv.org/abs/2612.45662v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.45662v1.pdf",
+  "title": "Geometry-based model for thresholds, growth rates, and heat flux of localized ITG modes in tokamaks",
+  "abstract": "Inspired by recent work studying transport in tokamaks and stellarators, we construct a phenomenological model for ion temperature gradient (ITG) heat fluxes from nonlinear gyrokinetic simulations, which supposes a linear scaling with the temperature gradient ratio $a/L_{T}$, with $a$ the minor radius and $L_{T}$ the temperature gradient scale length. It is argued that the often-invoked scaling from critical balance theories - that the turbulence outer scale wavenumber decreases in tandem with the temperature gradient length scale - could also be linked to enforcing nonlinear marginal stability relative to the nonlinear threshold in a time-averaged sense. The model nonlinear threshold is composed of terms inferred from linear and nonlinear simulations, for which the terms are products of field-line averages of well-known metrics that appear in the gyrokinetic equation. Using Miller tokamak equilibria, we scan in safety factor $q$, major radius $R_{maj}$, and shear $\\hat{s}$ to produce a small data set to fit the model. Field-line averages use a guess for the electrostatic potential variation along the field line, centered on locations of ``bad'' magnetic curvature and modulated by magnetic shear. Given that the linear and nonlinear thresholds, growth rates, and nonlinear stiffness are evaluated independently, the estimates from the model can be improved over time via comparison with larger data sets. Ideally, the model could be used as a framework for transport studies, comparison with experiments, turbulence optimization, or inspiration for quasilinear modeling.",
+  "authors": [
+    "G. T. Roberg-Clark"
+  ],
+  "published": "2026-12-28T23:20:44Z",
+  "updated": "2026-12-28T23:20:44Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2612.44979v1",
+  "url": "https://arxiv.org/abs/2612.44979v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.44979v1.pdf",
+  "title": "A discrete perfectly matched layer for the Yee scheme in systems with arbitrary charge",
+  "abstract": "Simulating electromagnetic fields in unbounded vacuum on a finite computational grid is a fundamental problem in computational electromagnetics. The widely used complex-frequency-shifted convolutional perfectly matched layer (CFS-CPML) suppresses boundary reflections but can distort the long-range self-fields of charges within the computational domain. We propose a general approach to constructing absorbing layers that match the boundary response of the discrete Maxwell equations on an unbounded grid. For the three-dimensional Yee scheme, we combine discrete admittance matching with bilinear time discretization and a curl-free correction to the initial electric field at the outer wall. The resulting layer accommodates arbitrary charge and current distributions in the physical domain and achieves perfect matching at the vacuum interface for any superposition of vacuum modes. Compared with CFS-CPML, the method substantially reduces boundary errors with only modest increases in computational work and memory use.",
+  "authors": [
+    "Haowei Hu",
+    "Jiayi Sun",
+    "Yizhi Zhang",
+    "Wenxuan Wu",
+    "Zhilong Pan",
+    "Xiujie Deng",
+    "Chuanxiang Tang"
+  ],
+  "published": "2026-12-28T15:04:27Z",
+  "updated": "2026-12-28T15:04:27Z",
+  "categories": [
+    "physics.acc-ph",
+    "physics.comp-ph",
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.acc-ph"
+}

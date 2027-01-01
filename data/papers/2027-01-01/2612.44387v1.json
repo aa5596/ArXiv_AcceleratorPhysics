@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2612.44387v1",
+  "url": "https://arxiv.org/abs/2612.44387v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.44387v1.pdf",
+  "title": "Detailed Design of a Runaway Electron Flux Probe for Measuring Runaway-Electron Parameters in Tokamaks",
+  "abstract": "Direct detection of Runaway Electrons in tokamaks remains challenging due to their extremely high energies and the associated intense heat loads. These energetic electrons can significantly degrade plasma performance, cause severe damage to plasma-facing components, and pose risks to structural integrity, particularly during plasma disruptions. However, they also serve as valuable diagnostic tools for investigating magnetic fluctuations and instability dynamics. To explore this dual nature, a novel RE flux probe has been designed for the ADITYA-U tokamak. Dedicated RE-dominated plasma scenarios, characterized by high loop voltage and low plasma density, provide favourable conditions for studying RE dynamics. The probe is designed to interact directly with energetic electrons incident on its plasma-facing surface and estimate their flux. The multi-stage detector configuration provides partial energy discrimination through the differential responses of the scintillation stages, while the third detector provides a HXR reference for background subtraction. The probe design and performance are assessed using analytical calculations and Particle and Heavy Ion Transport code System (PHITS) Monte Carlo simulations. Experimental calibration and validation using monoenergetic electron beams are proposed as future work. The proposed diagnostic is intended to provide a compact platform for investigating RE characteristics in ADITYA-U and may be adapted for other energetic-electron environments, including accelerator-based electron beams and laboratory plasmas.",
+  "authors": [
+    "Soumitra Banerjee",
+    "Santosh P. Pandya",
+    "Bhargav Soni",
+    "Harshita Raj",
+    "H. L. Swami",
+    "Subhadip Das",
+    "Saurav Kumar",
+    "Rakesh L. Tanna",
+    "Joydeep Ghosh"
+  ],
+  "published": "2026-12-28T07:17:58Z",
+  "updated": "2026-12-28T07:17:58Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2612.46314v1",
+  "url": "https://arxiv.org/abs/2612.46314v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.46314v1.pdf",
+  "title": "Memory-efficient while accurate simulation of the Vlasov--Maxwell--BGK system",
+  "abstract": "From the design of electric propulsion systems to the study of astrophysical phenomena, many applications require a kinetic description of gas and plasma dynamics beyond the limits of classical fluid models. In this work, we extend the Numerical Flow Iteration (NuFI) method to collisional rarefied gas and plasma flows modelled by the Bhatnagar--Gross--Krook (BGK) collision operator. The method retains the memory-efficient character of the collisionless formulation by storing only the time evolution of the electromagnetic fields and macroscopic moments, while reconstructing the distribution function on demand through integration along characteristics. Second-order temporal consistency is achieved through an exponential integration of the collision term with a trapezoidal approximation of the collision-frequency integral. The extension to the electromagnetic case is realised by coupling the collision discretisation with a Hamiltonian splitting of the Vlasov--Maxwell system. The properties of the proposed method are shown in theory and validated through a number of numerical benchmark cases. Comparisons with analytical solutions and a discrete velocity method demonstrate the accuracy of the proposed approach and its ability to employ substantially larger time steps exceeding the collisional time-scales.",
+  "authors": [
+    "Rostislav-Paul Wilhelm",
+    "Georgii Oblapenko",
+    "Fabio Bacchini"
+  ],
+  "published": "2026-12-29T09:56:22Z",
+  "updated": "2026-12-29T09:56:22Z",
+  "categories": [
+    "math.NA",
+    "physics.comp-ph",
+    "physics.plasm-ph"
+  ],
+  "primary_category": "math.NA"
+}

@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.45133v1",
+  "url": "https://arxiv.org/abs/2612.45133v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.45133v1.pdf",
+  "title": "Leveraging time-independent density functional theory for spectroscopic calculations. Application to highly compressed hot titanium plasmas at Mott transitions",
+  "abstract": "Density functional theory (DFT) solves the many-particle problem efficiently to provide accurate total energies and densities while sacrificing excitation spectra. We seek to leverage DFT calculations for plasma spectroscopy without invoking time-dependent formulations which are difficult to implement for highly-compressed hot ultrafast matter. A self-interaction-corrected transition-state formulation inclusive of electron-hole relaxation is implemented for leveraging \\textit{thermodynamic} average-atom models such as the neutral-pseudo-atom (NPA) model for \\textit{spectroscopy}. Both numerical Kohn--Sham orbitals and an NPA-fitted hydrogenic semi-analytic benchmark are studied, achieving $0.01\\%$--$0.03\\%$ agreement across H-like, He-like, and Li-like 10 to 13$\\times$ compressed Ti plasmas for electron temperatures $T_e$ in the keV range (10 to 30 million Kelvin) and ion temperatures $T_i \\sim 20$~eV. Line broadening is evaluated via multi-ion quantum partial-wave $T$-matrix scattering via the NPA-generated ion-ion structure factor, revealing a $20$\\% to $33$\\% line-width narrowing from attenuated small-angle forward scattering. The interactions of emitter and perturber core levels are treated via multi-center Slater--Koster $σ$--$π$ tight-binding inside the first coordination shell. Spectroscopic signatures of the incipient \\textit{Mott transition}---bonding-antibonding sub-band splitting, broadening by diagonal (Anderson) and off-diagonal (Lifshitz) disorder and enhanced phase-shift broadening---are illustrated for titanium plasmas in the ultra-fast dense-matter regime ($T_e \\gg T_i$).",
+  "authors": [
+    "M. W. C. Dharma-wardana"
+  ],
+  "published": "2026-12-28T16:46:30Z",
+  "updated": "2026-12-28T16:46:30Z",
+  "categories": [
+    "physics.plasm-ph",
+    "cond-mat.stat-mech"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

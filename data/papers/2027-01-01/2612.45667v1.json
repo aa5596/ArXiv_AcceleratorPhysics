@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2612.45667v1",
+  "url": "https://arxiv.org/abs/2612.45667v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.45667v1.pdf",
+  "title": "Methane Dissociation Facilitates Magnetic Field Generation in Ice Giants",
+  "abstract": "The multipolar magnetic fields of Uranus and Neptune are thought to be generated within a thin convecting shell of electrically conducting fluid, yet the identity of the conductor remains unresolved. Conductivity has been attributed largely to ionic transport in water and ammonia. Yet at ice-giant interior conditions, most conductive phases are superionic solids, whereas dynamo action requires bulk fluid motion. Methane is expected to be a major component of ice-giant interiors; here we report optical reflectivity and temperature measurements of shock-compressed methane spanning the pressure-temperature conditions of the ice-giant interiors, from which we derive its electrical conductivity. We observe an insulator-to-conductor transition at 70-150 GPa and 4,000-10,000 K, with the conductivity rising to metallic-like levels of several ~1e5 S/m - higher than that of the superionic ices, and carried by a fluid. This conductivity arises because methane dissociates, and electrons from the liberated hydrogen conduct. These results establish hydrocarbon dissociation as a dynamo-viable source of high electrical conductivity in ice giants, consistent with phase-separation models, and identify the conductivity of methane and other hydrocarbons as a key input for interior and dynamo models.",
+  "authors": [
+    "G. Tabak",
+    "T. -A. Suer",
+    "J. R. Rygg",
+    "M. Millot",
+    "T. R. Boehly",
+    "P. M. Celliers",
+    "N. Dasenbrock-Gammon",
+    "J. H. Eggert",
+    "S. Hamel",
+    "R. Jeanloz",
+    "Y. -J. Kim",
+    "K. Miyanishi",
+    "D. Murayama",
+    "T. Ogawa",
+    "N. Ozaki",
+    "T. Sano",
+    "E. G. Blackman",
+    "G. W. Collins"
+  ],
+  "published": "2026-12-28T23:31:00Z",
+  "updated": "2026-12-28T23:31:00Z",
+  "categories": [
+    "astro-ph.EP",
+    "cond-mat.mtrl-sci",
+    "physics.plasm-ph"
+  ],
+  "primary_category": "astro-ph.EP"
+}

@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2612.44718v1",
+  "url": "https://arxiv.org/abs/2612.44718v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.44718v1.pdf",
+  "title": "Alternating-phase focusing through phase slip in coupled-cavity linacs",
+  "abstract": "This study applies alternating-phase focusing to a coupled-cavity linac with a constant cell length in each tank. The rf phase seen by the beam changes as the particles gain energy. By choosing the length and number of cells in each tank, we used this phase slip to focus the beam longitudinally and transversely without quadrupole magnets. We derived the conditions for simultaneous stability and applied them to a 1296-MHz disk-and-washer linac for positive muons. Among four lattices, the smallest mean emittance growth was obtained with two tanks per focusing period and no prescribed ratio of the longitudinal to transverse phase advances. Particle tracking simulations yielded a transmission of $99.13\\%$ from 4.30 to 39.53~MeV over 10.16~m, neglecting muon decay. The transverse and longitudinal rms emittances increased by $9.9\\%$ and $13.2\\%$, respectively.",
+  "authors": [
+    "Masashi Otani"
+  ],
+  "published": "2026-12-28T11:57:45Z",
+  "updated": "2026-12-28T11:57:45Z",
+  "categories": [
+    "physics.acc-ph"
+  ],
+  "primary_category": "physics.acc-ph"
+}

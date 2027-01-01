@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.46889v1",
+  "url": "https://arxiv.org/abs/2612.46889v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.46889v1.pdf",
+  "title": "Nonlinear dynamics of 2D, PV-conserving fluid ITG with parallel coupling",
+  "abstract": "A two-dimensional, three-component (2D3C) fluid ITG model, which retains the standard diamagnetic nonlinearity that admits zonal flow destabilization and the FLR nonlinearity in the pressure equation that allows potential vorticity conservation, is proposed. It exhibits a bifurcation in nonlinear simulations between a zonal-flow-dominated state and a high-transport state characterized by streamers and turbulent eddies. In addition, unlike its pure 2D (i.e., k_{\\parallel}=0) counterpart, the 2D3C model can saturate in the high-transport regime without large-scale dissipation, provided enough perpendicular wavenumbers below the selected parallel wavenumber are included by considering a sufficiently large box size. Overall, this points towards a picture of finite k_{\\parallel} acting as an effective large-scale dissipation, similar to what happens in dissipative drift-wave turbulence. A detailed study of energy transfer shows that it is the transfer of internal energy from large-scale pressure fluctuations to parallel and total drift-wave energies, which are then transferred to small scales to be dissipated, that allows this saturation.",
+  "authors": [
+    "Giridharan Paramasivam",
+    "Özgür D. Gürcan"
+  ],
+  "published": "2026-12-29T16:24:39Z",
+  "updated": "2026-12-29T16:24:39Z",
+  "categories": [
+    "physics.plasm-ph",
+    "physics.flu-dyn"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

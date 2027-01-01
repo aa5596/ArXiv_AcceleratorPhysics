@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.45324v1",
+  "url": "https://arxiv.org/abs/2612.45324v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.45324v1.pdf",
+  "title": "Radiation reaction in locally-constant, locally-monochromatic, locally-local and locally-general fields",
+  "abstract": "We study quantum radiation reaction experienced by high-energy electrons passing through a pulsed plane wave background field $F_{μν}(t+z)$. Most existing methods are based on a locally-constant-field (LCF) approximation, where the plane wave is approximated as a constant-crossed field during each photon emission. A few methods are based on different types of locally-monochromatic-field (LMF) approximations, where the plane wave is approximated as monochromatic during each photon emission. We show how to combine these ideas into a locally-local approximation, and how to go beyond these approximations and consider general plane waves, with the only assumption being that the pulse length and intensity should be large enough that the dominant contribution to higher orders in $α$ is still given by incoherent products of $\\mathcal{O}(α)$ building blocks.",
+  "authors": [
+    "Greger Torgrimsson"
+  ],
+  "published": "2026-12-28T18:32:49Z",
+  "updated": "2026-12-28T18:32:49Z",
+  "categories": [
+    "hep-ph",
+    "physics.plasm-ph"
+  ],
+  "primary_category": "hep-ph"
+}

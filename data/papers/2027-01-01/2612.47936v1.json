@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.47936v1",
+  "url": "https://arxiv.org/abs/2612.47936v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.47936v1.pdf",
+  "title": "A model for turbulent magnetic reconnection",
+  "abstract": "We propose a model for turbulent reconnection, within the framework of magnetohydrodynamics, where the velocity field in the induction equation is incompressible, random, Gaussian, white-in-time, with spatial correlation -- the Kazantsev-Batchelor-Kraichnan ensemble. Using renormalized perturbation theory upto one loop, we find that the effective magnetic diffusivity   $η= η_{\\rm 0} + η_{\\rm T}$, where $η_{\\rm 0}$ is the molecular magnetic diffusivity and $η_{\\rm T}$, the turbulent magnetic diffusivity, is   proportional to the integral of $(d-1)$-th moment of the kinetic energy in $d$ dimensions. Hence the reconnection rate remains finite in the limit $η_{\\rm 0}\\to 0$, i.e., we obtain fast reconnection.",
+  "authors": [
+    "Dhrubaditya Mitra",
+    "Nobumitsu Yokoi"
+  ],
+  "published": "2026-12-30T07:42:22Z",
+  "updated": "2026-12-30T07:42:22Z",
+  "categories": [
+    "physics.plasm-ph",
+    "astro-ph.HE",
+    "astro-ph.SR"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

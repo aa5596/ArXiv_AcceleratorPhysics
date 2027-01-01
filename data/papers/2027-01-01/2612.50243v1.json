@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2612.50243v1",
+  "url": "https://arxiv.org/abs/2612.50243v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.50243v1.pdf",
+  "title": "Fast neutrals at the electrode of an argon radio-frequency discharge: what a retarding field energy analyser does not detect",
+  "abstract": "Retarding field energy analysers (RFEAs) measure the energy of the ions that impinge on an electrode, but they do not detect neutrals. In an argon plasma, the Ar$^+$ ions transfer part of their energy to Ar atoms by charge exchange in the sheath, and the fast Ar neutrals created also reach the electrode. Here we calculate how much of this bombardment an RFEA does not detect. A Monte Carlo model follows the Ar$^+$ ions and the fast Ar neutrals across a collisional 13.56 MHz sheath with a maximum sheath voltage of 2000 V, at pressures from 0.5 to 10 Pa. The total energy that reaches the electrode per ion changes little with the pressure, but the share brought by the Ar neutrals increases from 14 % at 0.5 Pa to 27 % at 1.33 Pa and 70 % at 10 Pa. A lower Ar$^+$ ion energy at a higher pressure therefore does not mean that less energy per ion reaches the electrode. The share of the neutrals can be estimated from the mean ion energy if the mean sheath voltage is known. The Ar$^+$ ions arrive close to the normal. The Ar neutrals are more than 80 % of the particles above 35 eV that arrive at more than 10$^\\circ$ from it, which is of interest for the etching of high aspect ratio features. The calculated angular widths are similar to published values. The model overestimates the mean ion energy measured in one published experiment and underestimates that measured in another, so the shares given here are estimates.",
+  "authors": [
+    "Felipe Soberon"
+  ],
+  "published": "2026-12-31T11:02:15Z",
+  "updated": "2026-12-31T11:02:15Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

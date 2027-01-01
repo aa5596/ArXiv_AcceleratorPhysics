@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2612.43042v1",
+  "url": "https://arxiv.org/abs/2612.43042v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.43042v1.pdf",
+  "title": "Effect of the Virtual Electron-Ion Pairs on the Efficiency of Recombination in the Evolving Non-Ideal Plasmas",
+  "abstract": "The rate of recombination affects dramatically the evolution of non-ideal plasmas, particularly, the ultracold ones. Unfortunately, an accurate numerical simulation of this process remains a challenging task. Along with a huge difference in the characteristic spatial and temporal scales of motion of the free and bound electrons, it is unclear what is the exact criterion of a recombination event if motion of the charged particles is treated in the framework of classical mechanics. Namely, how many electron-ion pairs identified by a certain number of revolutions - according to the Lankin-Norman criterion - will ultimately recombine into the neutral atoms? To answer this question, we performed a series of simulations of such plasmas by the method of \"scalable frames\" and analyzed in detail the resulting trajectories. It was found that about 1/3 of the pairs can be destroyed again due to the multi-body interactions, while the remaining 2/3 of them will definitely recombine to the ground-state atoms due to the quantum transitions. Therefore, this 1.5 times discrepancy should be interpreted as the uncertainty inherent to any classical treatment of the recombination; and it can be resolved only by a self-consistent quantum analysis.",
+  "authors": [
+    "Yurii V. Dumin"
+  ],
+  "published": "2026-12-26T21:30:25Z",
+  "updated": "2026-12-26T21:30:25Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}
