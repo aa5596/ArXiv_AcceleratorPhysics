@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2608.14959v2",
+  "url": "https://arxiv.org/abs/2608.14959v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.14959v2.pdf",
+  "title": "Development of a 10 mol% Rubidium-doped CsI Crystal for $^{87}$Rb Beta-Spectroscopy and Sterile Neutrino Searches",
+  "abstract": "The third-forbidden non-unique beta-decay of $^{87}$Rb to $^{87}$Sr (Q$_β= 282.275(6)$ keV) has long served as an important benchmark for understanding forbidden beta-decay. To investigate this, we have developed a novel CsI scintillator with a 10 mol% Rb concentration using the Bridgman method. The incorporated $^{87}$Rb serves as an intrinsic radioactive source, enabling a source-in-detector configuration with high detection efficiency and minimal energy loss for low-energy electrons from beta-decay. We investigated both Rb doped and Tl co-doped CsI crystals and characterized their scintillation properties, including light yield, energy resolution, and non-linear response. We report distinct scintillation characteristics for the CsI:Rb and CsI:Tl,Rb crystals, with light yields of $1.38\\pm0.01$ and $4.73\\pm0.13$ PE/keV, respectively. Using the measured $^{87}$Rb beta-spectrum, we search for a keV-scale sterile neutrino admixture through the characteristic kink-like distortion induced by a heavy neutrino mass eigenstate. This study provides a basis for future sterile neutrino searches using rubidium doped CsI crystal.",
+  "authors": [
+    "W. K. Kim",
+    "K. W. Kim",
+    "L. T. Truc",
+    "H. S. Lee",
+    "H. J. Kim",
+    "Y. D. Kim"
+  ],
+  "published": "2026-08-15T01:23:39Z",
+  "updated": "2026-12-31T03:29:01Z",
+  "categories": [
+    "physics.ins-det",
+    "hep-ex",
+    "nucl-ex"
+  ],
+  "primary_category": "physics.ins-det"
+}

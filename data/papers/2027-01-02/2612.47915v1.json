@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2612.47915v1",
+  "url": "https://arxiv.org/abs/2612.47915v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.47915v1.pdf",
+  "title": "Phase-Coherent Multitone Microwave Generation for Quantum Control",
+  "abstract": "Coherent excitation of multiple spin transitions depends on the amplitudes and relative phases of overlapping microwave fields. We present a microwave source that combines independently shaped tones on one output and controls their phase relative to a common time reference. After pilot correction, single-tone calibrations predicted the complex envelopes of five overlapping pulses and the second phase differences of equally spaced carrier triplets with root mean square errors of $0.682\\%$ and $0.342^\\circ$, respectively. These phase combinations reject a common oscillator reset delay that shifts each carrier relative to the sequencer gate. From the sequencer and generator clock frequencies, we predict how the gate-referenced phases cluster after program reloads and suppress this variation by aligning the sequence start to the generator clock. Two distinct controllers sharing a frequency reference and trigger maintained a stable phase difference at 100 MHz and a subnanosecond mean timing offset across a single delay-compensated pulse train. In a Ramsey experiment on nitrogen-vacancy centers in diamond, the final pulse phase programmed by a single controller selected the spin quadrature read out via spin-dependent fluorescence.",
+  "authors": [
+    "Shihao Ru",
+    "Haifei Wang",
+    "Jiakai Chen",
+    "Weibo Gao"
+  ],
+  "published": "2026-12-30T07:26:18Z",
+  "updated": "2026-12-30T07:26:18Z",
+  "categories": [
+    "quant-ph",
+    "physics.ins-det"
+  ],
+  "primary_category": "quant-ph"
+}

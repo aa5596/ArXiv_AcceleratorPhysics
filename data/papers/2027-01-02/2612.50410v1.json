@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.50410v1",
+  "url": "https://arxiv.org/abs/2612.50410v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.50410v1.pdf",
+  "title": "Dissociative recombination and excitation of H$_2^+$ and its isotopologues by multichannel quantum-defect theory",
+  "abstract": "We report model rate coefficients and cross sections for dissociative recombination (DR) and dissociative excitation (DE) of H2+, HD+, HT+, D2+, DT+ and T2+, with two-step multichannel quantum-defect theory and R-matrix input for vibrational levels v bound in a box of 20 Bohr radii and rotational quantum numbers N+ <= 35. A composite DE joins resonant and direct excitation. Below 1.1 eV the change of the rotational level in the collision is included, by a frame transformation, only for the homonuclear ions; for the heteronuclear ions it is neglected. The absolute DR of vibrationally excited ions is not validated: for hot H2+ the model lies between storage-ring data and the cross section recommended from older beam data, whose rate coefficients differ by factors of 2.8-2.9 at electron temperatures Te = 0.3-1 eV. The composite DE is 1.23-1.72 times that measured for hot H2+. The internuclear distance beyond which the coupling of the main resonance is set to zero was chosen after comparison with HD+(v=0) storage-ring data. Changing one input at a time changes the averaged DR of H2+ at Te <= 1 eV by at most 41%, but that of its single levels v <= 8 by up to a factor of 2.4, and that of v=0 of T2+ by about 7. The data are level-resolved input for collisional-radiative models.",
+  "authors": [
+    "Seiki Saito"
+  ],
+  "published": "2026-12-31T12:52:10Z",
+  "updated": "2026-12-31T12:52:10Z",
+  "categories": [
+    "physics.atom-ph",
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.atom-ph"
+}

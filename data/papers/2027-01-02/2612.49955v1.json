@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.49955v1",
+  "url": "https://arxiv.org/abs/2612.49955v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.49955v1.pdf",
+  "title": "Generalized Drift-Kinetic Theory of Magnetic Islands with Finite-Width Chaotic Layer",
+  "abstract": "The growth of a neoclassical tearing mode depends on how much of the pressure gradient survives across the magnetic island. Near the island separatrix, overlapping secondary island chains can form a layer of chaotic field lines, where parallel streaming may relax the gradient that an isolated island sustains. We extend the drift kinetic theory of small magnetic islands in a low-collisionality tokamak plasma to include such a layer. The layer field is prescribed as a sum of harmonics localised near the separatrix, and the equations are expanded in its amplitude. At first order, a phase-weighted orbit average gives the response of passing electrons along the drift island contours, with one new term, the detuning from the secondary resonance. In the limit of small orbit width, the response jumps at each passage through the resonance by an amount proportional to the displacement of the field line across the contours. For trapped electrons, this displacement is undone within each bounce, so to leading order the magnetic drive does not enter the bounce-averaged response. Ions respond to the layer only through its electrostatic potential, found from quasineutrality. At second order, the product of the layer field and the electron response adds one term to the island equation, which competes with collisions in setting the gradient across the contours. This gives a closed set of equations for the island, electron response and potentials. We discuss when the linear response remains valid for overlapping secondary chains. The numerical solution is left for future work.",
+  "authors": [
+    "V. E. Khavin",
+    "A. V. Dudkovskaia",
+    "D. M. Orlov"
+  ],
+  "published": "2026-12-31T07:14:53Z",
+  "updated": "2026-12-31T07:14:53Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

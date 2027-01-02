@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.47827v1",
+  "url": "https://arxiv.org/abs/2612.47827v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.47827v1.pdf",
+  "title": "Joint WBA-LD-LCS Diagnostics of Toroidally Nonuniform Magnetic Topology and Three-Dimensional LCS Reconstruction in RFP Simulations",
+  "abstract": "This study develops a joint diagnostics of the representative magnetic topologies in the nonlinear MHD simulations of reversed-field pinch (RFP) plasmas using three complementary approaches: the weighted Birkhoff average (WBA), the Lagrangian-descriptor-like metrics, and the Lagrangian coherent structures (LCS). The results show good spatial correspondence among the features of magnetic topology identified by the three methods. They jointly characterize magnetic topology at different stages of evolution from complementary perspectives: the regularity of field-line trajectories, resonant winding structures and the local redistribution of field-line helicity, and the finite-length separation structures in magnetically chaotic regions. Based on these results, a method is proposed for reconstructing three-dimensional candidate LCS using the field-line mapping from a single reference section and chain-rule relations between the mapping Jacobians. Within the numerically reliable range of mapping, the finite-time Lyapunov exponent (FTLE) fields on neighboring toroidal sections can be reconstructed from reference-section trajectory data, reducing repeated field-line tracing and enabling the construction of three-dimensional candidate LCS. The resulting framework combines complementary magnetic-topology diagnostics with multisection FTLE reconstruction and has the potential to be applied to other magnetic configurations.",
+  "authors": [
+    "Shunrong Ren",
+    "Ping Zhu",
+    "Hong Li",
+    "Wentan Yan"
+  ],
+  "published": "2026-12-30T06:01:57Z",
+  "updated": "2026-12-30T06:01:57Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

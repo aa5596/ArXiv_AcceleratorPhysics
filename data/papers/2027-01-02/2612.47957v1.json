@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.47957v1",
+  "url": "https://arxiv.org/abs/2612.47957v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.47957v1.pdf",
+  "title": "Multi-Threshold Sampling: Distribution of the Recorded Crossing Measure and Precision Bounds for Parameter Estimation",
+  "abstract": "Multi-threshold sampling records when and in which direction a signal crosses prescribed levels. How precisely can the full record determine signal parameters? Building on our analysis of first recorded crossing times, we derive the law of the recorded crossing measure and conditional Cramér-Rao bounds for locally unbiased estimation of parameters and their functions. Identifying the initial threshold levels yielding each record gives an explicit probability formula and a finite-dimensional approximation converging in total variation. We prove convergence of a variational approximation to Fisher information based on nearby record laws. With four thresholds per channel at the level chosen to limit false triggers, our main score fit detects no gain in waveform onset difference estimation over first recorded crossing times. For energy estimation in the continuous biexponential-Gaussian model, we fix the windows and quantization grid as in our experiments and vary only the mean total detected photon count. With uniformly spaced thresholds, the energy resolution bound given recording approaches the unconditional photon count bound in the observation window. Convergence is uniform over positive dead times but slower than any inverse power of the threshold count. These results guide threshold and readout choices for timing and energy measurements.",
+  "authors": [
+    "Ao Qiu",
+    "Qingguo Xie"
+  ],
+  "published": "2026-12-30T07:58:41Z",
+  "updated": "2026-12-30T07:58:41Z",
+  "categories": [
+    "eess.SP",
+    "physics.ins-det"
+  ],
+  "primary_category": "eess.SP"
+}

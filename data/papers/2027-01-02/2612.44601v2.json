@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2612.44601v2",
+  "url": "https://arxiv.org/abs/2612.44601v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.44601v2.pdf",
+  "title": "Detector-Agnostic Track Reconstruction at FCC-ee",
+  "abstract": "Several FCC-ee detector concepts employ gaseous tracking systems, where a low material budget and a large number of measurements enable high-precision tracking, but wire-based measurements introduce a left--right ambiguity. We present a detector-agnostic track reconstruction chain, implemented as Gaudi algorithms within Key4hep, designed to operate across different tracking technologies, including wire-based detectors. Track finding is performed with GGTF, which represents hits as projective geometric algebra multivectors and groups them using a GATr network trained with object condensation and deployed through ONNX Runtime. The resulting track candidates are subsequently fitted with GENFIT2, whose DAF resolves left--right ambiguities in wire measurements and rejects outliers. The reconstruction chain is evaluated using $\\mathrm{Z}\\to\\mathrm{q\\bar{q}}$ ($\\mathrm{q}=\\mathrm{u,d,s}$) events at $\\sqrt{s}=91\\;\\text{GeV}$ in the IDEA detector concept, featuring a drift chamber as its main tracking system. The tracking efficiency exceeds 95\\% above 0.1 GeV and reaches 99\\% above 0.7 GeV, with a per-mille-level fake rate above 0.2 GeV. The fitted tracks achieve a relative $p_\\mathrm{T}$ resolution of $7\\times10^{-4}$ and impact-parameter resolutions of approximately 3 mm at high momentum. CPU processing takes 0.2--5 s per event for track finding, while the fitting time is dominated by looping tracks.",
+  "authors": [
+    "Andrea De Vita",
+    "Patrizia Azzi",
+    "Brieuc François"
+  ],
+  "published": "2026-12-28T10:18:40Z",
+  "updated": "2026-12-29T11:21:51Z",
+  "categories": [
+    "hep-ex",
+    "physics.comp-ph",
+    "physics.ins-det"
+  ],
+  "primary_category": "hep-ex"
+}

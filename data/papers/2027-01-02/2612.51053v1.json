@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.51053v1",
+  "url": "https://arxiv.org/abs/2612.51053v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.51053v1.pdf",
+  "title": "A kinetic theory of plasmas with memory",
+  "abstract": "Conventional plasma kinetic theories approximate collisions as instantaneous and therefore neglect memory associated with the finite duration of microscopic interactions. This approximation breaks down in moderately coupled and strongly magnetized plasmas. In this work, we derive a kinetic equation from the BBGKY hierarchy that retains memory effects, treats moderate coupling through equilibrium spatial correlations, and accounts for strong magnetization by including the magnetic field in the collisional dynamics. The resulting collision operator enables the direct, parameter-free calculation of time correlation functions. Quantitative agreement is demonstrated with experimental measurements of the velocity autocorrelation function in ultracold neutral plasmas, as well as molecular dynamics simulations of cross-field diffusion in a strongly magnetized plasma and electrical conductivity in a two-component plasma. Notably, it is shown that for strongly magnetized plasmas, finite-duration collision dynamics influence cross-field transport even in the static (zero-frequency) limit. This theory provides a microscopic framework for studying correlations in extreme plasmas beyond the conventional scale-separation assumptions.",
+  "authors": [
+    "Jarett LeVan",
+    "Scott D. Baalrud"
+  ],
+  "published": "2026-12-31T18:14:55Z",
+  "updated": "2026-12-31T18:14:55Z",
+  "categories": [
+    "physics.plasm-ph",
+    "cond-mat.stat-mech"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

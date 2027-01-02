@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.47096v1",
+  "url": "https://arxiv.org/abs/2612.47096v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.47096v1.pdf",
+  "title": "A roadmap for laser-plasma acceleration of spin-polarized protons and electrons",
+  "abstract": "High-energy, spin-polarized particle beams are relevant for many physics applications, ranging from nuclear physics to polarized fusion. Laser-plasma based accelerators provide significantly higher gradients than rf-based accelerators, but so far, preservation of polarization in such schemes has only been demonstrated for helium-3. In this paper, we describe a roadmap for the acceleration of spin-polarized protons and electrons from photodissociated hydrogen halide targets at the Shanghai Institute of Optics and Fine Mechanics together with the Forschungszentrum Jülich.",
+  "authors": [
+    "Lars Reichwein",
+    "Liangliang Ji",
+    "Alexander Pukhov",
+    "Markus Büscher"
+  ],
+  "published": "2026-12-29T18:16:12Z",
+  "updated": "2026-12-29T18:16:12Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

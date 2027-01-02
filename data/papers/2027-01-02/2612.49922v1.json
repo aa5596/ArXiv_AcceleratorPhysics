@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.49922v1",
+  "url": "https://arxiv.org/abs/2612.49922v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.49922v1.pdf",
+  "title": "The balance equation of physics information: Can physics-informed machine learning and experimental observations give you a unique system state?",
+  "abstract": "Experimental observations capture only a subset of the variables in physical and engineering systems, leaving others hidden. Therefore, how do we know that the system state is the same when we have the same observations? What if different hidden states can agree with the same observations? The main purpose of this review paper is to raise this question and provide a possible way to answer it. In the past decade, physics-informed machine learning has been developed to predict the experimentally inaccessible parameters. Although each machine learning algorithm will finally choose a system state, there is no guarantee that the chosen one is indeed reality. In this paper, we review this problem, mainly with examples from plasma chemistry coupled with fluid dynamics and pursue a general answer to it. We classify published works by the reason why their observation does not determine a unique state. We then show how machine learning algorithms predict a unique physics system state among multiple possibilities, and why it may not be the truth. Finally, we propose a theoretical approach from information theory, constraint-resolved entropy analysis (CREA), to show that in an experiment or physics-informed machine learning, a physical constraint can exclude possible states and decrease the Shannon entropy of our knowledge of the system, while at zero Shannon entropy, a unique state is determined but with no guarantee that it is true. This theory is proposed here for the first time, and its strict mathematical derivation and proof will follow in future papers.",
+  "authors": [
+    "Li Lin",
+    "Michael Keidar"
+  ],
+  "published": "2026-12-31T06:52:12Z",
+  "updated": "2026-12-31T06:52:12Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

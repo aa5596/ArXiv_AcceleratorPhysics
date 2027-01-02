@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.48346v1",
+  "url": "https://arxiv.org/abs/2612.48346v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.48346v1.pdf",
+  "title": "Optical Vortex Control of Spin Polarization in Laser Wakefield Acceleration",
+  "abstract": "Spin depolarization during injection poses a major challenge to generating highly polarized, high-charge electron beams in laser wakefield accelerators. We show that a weak Laguerre-Gaussian pulse superimposed on a Gaussian driver can substantially suppress depolarization by controlling the orbital dynamics of sheath electrons. Laser interference breaks the cylindrical symmetry of the wake and induces azimuthal electron motion. The resulting modification of electron trajectories is accompanied by enhanced acceleration and reduced spin precession near the rear of the plasma bubble. Consequently, electrons undergo less spin rotation following spin reversal, preserving a high degree of spin alignment. Quasi-three-dimensional particle-in-cell simulations demonstrate a doubling of beam polarization from approximately 40% to 80%, while maintaining nanocoulomb-level charge, percent-level energy spread, and a brightness exceeding $10^{15}\\,\\mathrm{A}\\,\\mathrm{m}^{-2}$ per 0.1% bandwidth. The same scheme also enables control over the transverse structure and orbital angular momentum of the injected bunch.",
+  "authors": [
+    "Jia Wang",
+    "Wentao Wang",
+    "Song Li",
+    "Ke Feng",
+    "Gaojie Zeng",
+    "Kangnan Jiang",
+    "Hai Jiang",
+    "Yanjie Ge",
+    "Shixia Luan",
+    "Ruxin Li"
+  ],
+  "published": "2026-12-30T12:21:34Z",
+  "updated": "2026-12-30T12:21:34Z",
+  "categories": [
+    "physics.plasm-ph",
+    "physics.acc-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

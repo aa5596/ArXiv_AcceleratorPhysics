@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2508.04103v2",
+  "url": "https://arxiv.org/abs/2508.04103v2",
+  "pdf_url": "https://arxiv.org/pdf/2508.04103v2.pdf",
+  "title": "Compact and robust optical frequency reference module based on reproducible and redistributable optical design",
+  "abstract": "Stabilized optical frequency references (OFRs) are indispensable for atom-based quantum technologies, optical communications, and precision metrology. As these systems become more sophisticated, demands for compactness, robustness, and straightforward reproduction have grown. Here, we present a robust 19-inch rack-mountable OFR module designed via a web-based CAD workflow that allows straightforward redistribution and reproduction. Its optical subsystem, designed from a modeled laser beam path, places optical elements with sub-millimeter accuracy on a custom-machined aluminum plate, allowing assembly without extensive alignment and providing high mechanical stability. The overlapping Allan deviation of the heterodyne beat note between two nominally identical modules is $σ_y(1~\\mathrm{s})\\approx3\\times10^{-10}$, following a $τ^{-1/2}$ dependence down to $6.8\\times10^{-11}$ near $τ\\approx42$ s. The module maintains frequency-stable operation for several months without user intervention, and the laser remains locked under hand-applied impulsive shocks with peak accelerations up to 4.3 g. All design files, including mechanical and optical metadata, are openly shared for reproduction and adaptation.",
+  "authors": [
+    "Jiwon Wi",
+    "Taehee Kim",
+    "Junki Kim"
+  ],
+  "published": "2025-08-06T05:46:12Z",
+  "updated": "2026-12-30T16:59:19Z",
+  "categories": [
+    "physics.atom-ph",
+    "physics.ins-det",
+    "physics.optics"
+  ],
+  "primary_category": "physics.atom-ph",
+  "doi": "10.1016/j.cap.2026.12.014"
+}

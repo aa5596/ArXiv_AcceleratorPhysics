@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2612.45521v2",
+  "url": "https://arxiv.org/abs/2612.45521v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.45521v2.pdf",
+  "title": "Unanticipated spiral drift of a self-unwinding deployer for deep-sea neutrino telescope arrays",
+  "abstract": "Neutrino telescopes observe the high-energy Universe with optical sensors that record rare neutrino interactions across a cubic kilometre or more of deep water or ice. In deep-sea telescopes these sensors hang on hundreds of strings, several hundred metres long and tens of metres apart, which must be installed without drifting into one another. Self-unwinding deployers, which install a string from a buoyant drum that rises and pays it out, were expected to rise almost vertically, drifting slightly with the current. Here we report that, in a sea trial at a water depth of about 1,900 m, such a deployer instead drifted against the estimated current, reversed its drift and yawed by more than half a revolution while paying out a 220 m string, a motion we call spiral drift. Its motion relative to the water rotated with the drum axis, consistent with a body-fixed, Magnus-type lateral force from the unwinding rotation. Cable tension at offset exit points can yaw the deployer and rotate this force with it. Still-water tests support the force, and a coupled yaw-translation model the yaw. Because the cable payout locks the spin ratio near one, the drum rotation is inherent to self-unwinding. In the model, a yaw number separates straight drift from curled, self-limiting paths: in a 650 m scenario, yaw reduced the maximum excursion to about a third of that with a fixed axis. A free heading, an offset cable exit and the initial azimuth are candidate passive measures for installing strings in dense arrays.",
+  "authors": [
+    "Xu Guo",
+    "Yu Chen",
+    "Si Zou",
+    "Chang Huang",
+    "Xiaoxian Guo",
+    "Junchao Ma",
+    "Hualin Mei",
+    "Xinliang Tian"
+  ],
+  "published": "2026-12-10T06:06:35Z",
+  "updated": "2026-12-31T11:38:33Z",
+  "categories": [
+    "physics.ins-det",
+    "astro-ph.IM"
+  ],
+  "primary_category": "physics.ins-det"
+}

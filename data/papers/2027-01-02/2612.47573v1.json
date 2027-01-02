@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.47573v1",
+  "url": "https://arxiv.org/abs/2612.47573v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.47573v1.pdf",
+  "title": "Graph-Based Pair Selection for SBAS InSAR Time Series",
+  "abstract": "Interferometric synthetic aperture radar (InSAR) measures ground deformation with millimeter precision, but turning image archives into deformation time series is limited mainly by processing cost: every interferogram must be formed, filtered, and unwrapped, and a 150-image archive already contains over 11\\,000 candidate pairs. Choosing which pairs to process is thus a key step of small baseline subset (SBAS) analysis. Existing strategies rely on simple geometric rules, such as a maximum time separation between images, or discard pairs of low expected quality. Pair quality, measured by interferometric coherence, can be predicted before any interferogram is formed, but we show that simply keeping the pairs with the highest predicted coherence fails: these pairs are concentrated at short time separations and leave many acquisition dates disconnected. We instead treat pair selection as a network design problem. We first build the network of highest total predicted coherence that connects all dates, a maximum spanning tree, and then add high-coherence pairs so that every date is covered by several interferograms. We compare it with the main strategies of the literature on a benchmark that embeds synthetic deformation in real Sentinel-1 data from Colorado. When only a small number of interferograms can be processed, the proposed selection reduces displacement errors by about 30~mm with respect to the classical methods and remains competitive at larger budgets, and a fully synthetic benchmark confirms the benefit of this network-design approach. With pair quality predictable in advance, the key to efficient pair selection is the structure of the network.",
+  "authors": [
+    "Bertrand Rouet-Leduc",
+    "Claudia Hulbert"
+  ],
+  "published": "2026-12-30T01:52:43Z",
+  "updated": "2026-12-30T01:52:43Z",
+  "categories": [
+    "physics.geo-ph",
+    "physics.ins-det"
+  ],
+  "primary_category": "physics.geo-ph"
+}

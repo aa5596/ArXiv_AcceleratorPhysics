@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.46529v1",
+  "url": "https://arxiv.org/abs/2612.46529v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.46529v1.pdf",
+  "title": "Predicting Microwave Surface Roughness Losses Using Bruggeman's Effective Medium Theory",
+  "abstract": "Conductor loss due to microscopic surface roughness significantly degrades the performance of high-Q microwave cavities, particularly at cryogenic temperatures where the skin depth becomes comparable to the roughness scale. We present a predictive electromagnetic model based on Bruggeman's effective medium theory (Bruggeman EMT) that generalizes classical gradient models by accounting for local depolarization within the rough interface. By mapping the surface height profile onto a stratified medium with a depth-dependent effective conductivity, the model captures the enhanced surface impedance across the transition layer. We benchmark this framework experimentally using a 15-GHz sapphire-loaded cavity with copper end-plates spanning submicron root-mean-square roughness values at both 300 K and 4 K. The measured microwave losses agree closely with Bruggeman EMT predictions without adjustable empirical fitting parameters. Additionally, we derive analytical approximations and tolerance bounds for surface roughness in high-conductivity resonators, providing practical design criteria for cavity fabrication in quantum sensing and precision metrology.",
+  "authors": [
+    "Jacob Lindahl",
+    "Jianyang Qi",
+    "Gagandeep Kaur",
+    "Junu Jeong"
+  ],
+  "published": "2026-12-29T12:56:34Z",
+  "updated": "2026-12-29T12:56:34Z",
+  "categories": [
+    "physics.ins-det"
+  ],
+  "primary_category": "physics.ins-det"
+}

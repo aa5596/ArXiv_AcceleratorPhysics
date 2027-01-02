@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.06817v2",
+  "url": "https://arxiv.org/abs/2612.06817v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.06817v2.pdf",
+  "title": "Temperature relaxation between two ion species of comparable mass: molecular dynamics from weak to strong coupling",
+  "abstract": "We use molecular dynamics (MD) to determine how the mass ratio and the choice of the initially hotter species affect the temperature relaxation between two ion species of equal charge and number density. The ions interact through the bare Coulomb potential in a uniform neutralizing background. We study mass ratios of 1, 2, 4, and 16 at coupling strengths Gamma = 0.1, 0.5, and 2.5, with an initial temperature ratio of 2 and either species initially hotter. The relaxation time, defined as the time integral of the normalized temperature difference, is shorter than that of the effective potential theory (EPT) evaluated without the modified-Enskog factor: the ratio of the two decreases from 0.83 to 0.95 at Gamma = 0.1 to 0.47 to 0.64 at Gamma = 2.5 and is smallest at mass ratios 1 and 2. At all three couplings, the relaxation is slower when the lighter species is initially hotter, and at mass ratios 2 and 4 EPT underestimates this asymmetry. At Gamma = 0.1, where a description by binary collisions is valid, we compare MD with a Boltzmann calculation whose collision strength is taken from a separate MD measurement of the friction between the species. In this calculation, the deformation of the velocity distributions lengthens the relaxation. MD relaxes faster than the calculation; the difference has the size and the dependence on the mass ratio of a first-order estimate of dynamic screening, and the MD times lie within 7% of those of the same calculation with Maxwellian distributions. At Gamma = 2.5, the relaxation is not exponential and is accompanied by an exchange between kinetic and potential energy. A table and an interpolation formula give the relaxation time in physical units, with an estimated accuracy of 10 to 15% within their range of applicability.",
+  "authors": [
+    "Jawon Jo",
+    "Jeong-Young Ji",
+    "Min Uk Lee"
+  ],
+  "published": "2026-12-04T03:54:08Z",
+  "updated": "2026-12-30T05:02:21Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

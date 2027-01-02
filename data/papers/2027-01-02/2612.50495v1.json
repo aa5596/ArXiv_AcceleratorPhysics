@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.50495v1",
+  "url": "https://arxiv.org/abs/2612.50495v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.50495v1.pdf",
+  "title": "Collisional-radiative rate coefficients of molecular hydrogen and its isotopologues for edge-plasma modelling",
+  "abstract": "For models of the edge plasma of magnetic-confinement fusion reactors, we provide collisional-radiative rate coefficients for the destruction of H$_2$ in its vibrational and rotational levels $(v,J)$ and of HD, D$_2$, HT, DT and T$_2$ in their vibrational levels ($J=0$), split into fourteen channels by the final atoms, and the code that computes them. The tables of H$_2$, D$_2$ and T$_2$ ($J=0$) come with the uncertainty that follows from that of the atomic and molecular data used. The data of the molecular ion, including dissociative recombination (DR) resolved in the principal quantum number $n$ of the excited atom formed, come from a companion calculation. Molecule-activated recombination (MAR) proceeds mostly through charge exchange of vibrationally excited molecules, for which two calculations differ by up to a factor of two. With each input drawn from its estimated range, the 16-84% range of MAR is 0.63-2.4 times the value of the tables for $v\\le4$ at electron temperatures of 2.5-6.3 eV and electron densities of $10^{19}$-$10^{20}$ m$^{-3}$. MAR falls with density because the excited atoms formed by DR are ionized again; the shape of their $n$ distribution changes MAR by up to a factor of 2.0 at $10^{21}$ m$^{-3}$. The present data do not determine the isotope ratio of MAR: the 2.5-97.5% range of the D$_2$/H$_2$ ratio of the ground level is 0.29-1.28 at 0.63-1.6 eV. The tables do not include the conversion of H$_2^+$ into H$_3^+$; corrections for it and for the ion temperature, the flow, the rotational and vibrational populations and the Lyman opacity are given separately.",
+  "authors": [
+    "Seiki Saito"
+  ],
+  "published": "2026-12-31T13:42:41Z",
+  "updated": "2026-12-31T13:42:41Z",
+  "categories": [
+    "physics.plasm-ph",
+    "physics.atom-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

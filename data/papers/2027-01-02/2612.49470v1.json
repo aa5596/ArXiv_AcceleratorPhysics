@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.49470v1",
+  "url": "https://arxiv.org/abs/2612.49470v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.49470v1.pdf",
+  "title": "Sparse-ILT Densities for Spectroscopy: Recovering Lifetime Distributions in Standard-FOV Clinical PET",
+  "abstract": "Positron annihilation lifetime spectroscopy could complement PET imaging within the same acquisition by providing information on tissue oxygenation and molecular-scale structure relevant to cancer characterization, but is challenging on clinical scanners because counts are scarce and acquisition protocols are fixed. We approach the problem through continuous density estimation to avoid binning. Our statistical model captures both the physics of positron annihilation and the effects of hardware and post-processing in acquisition systems. This includes a correction for censoring, which otherwise shortens the longer lifescales. We formulate lifetime reconstruction as a likelihood estimation problem over the model's inverse Laplace transform (ILT) to leverage linearity and computational efficiency, while mitigating grid limitations by jointly pruning excess timescales with a sparsity prior. We validate the approach on simulated and clinical PET data, demonstrating the feasibility of recovering lifetime distributions across different anatomical regions in acquisitions with an unmodified standard-FOV commercial scanner. Code will be available at https://github.com/AleixBP/PASTIS and generalizes to exponential-mixture spectroscopy in measurements affected by windowing, censoring, or detector noise.",
+  "authors": [
+    "Aleix Boquet-Pujadas",
+    "Lars Gerchow",
+    "Carlos Vigo",
+    "Irene A. Burger",
+    "Mirja C. Nolff",
+    "Patricia Beer",
+    "Valerie Treyer",
+    "Benjamín Béjar"
+  ],
+  "published": "2026-12-30T23:12:41Z",
+  "updated": "2026-12-30T23:12:41Z",
+  "categories": [
+    "eess.IV",
+    "physics.ins-det",
+    "physics.med-ph"
+  ],
+  "primary_category": "eess.IV"
+}

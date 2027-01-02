@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.49658v1",
+  "url": "https://arxiv.org/abs/2612.49658v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.49658v1.pdf",
+  "title": "Tracer Diffusion in Strongly Coupled Plasmas",
+  "abstract": "Diffusion coefficients of trace ions in dense plasmas are used for modeling transport in astrophysics and fusion, but no general theory exists at strong coupling. We argue that a practical solution follows from simple theory where an ion of charge $Z$ is effectively a sphere of radius $Z^{1/3}$. High charge impurities therefore diffuse as Stokes--Einstein spheres in a viscous host while low charge impurities instead percolate through a heavier host. We derive a simple analytic law and show that it agrees with molecular dynamics simulations to about 10\\% for charge ratios as large as 32. For the lightest ions, the percolation branch even continues to work when the host crystallizes.",
+  "authors": [
+    "Matt E Caplan",
+    "Nevin T Smith"
+  ],
+  "published": "2026-12-31T03:08:55Z",
+  "updated": "2026-12-31T03:08:55Z",
+  "categories": [
+    "physics.plasm-ph",
+    "astro-ph.SR"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

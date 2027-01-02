@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2612.50387v1",
+  "url": "https://arxiv.org/abs/2612.50387v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.50387v1.pdf",
+  "title": "Transitions from high to low transport and spontaneous imbalance in interchange-driven Alfvénic turbulence",
+  "abstract": "We study a fluid model of the buoyancy-driven dynamics of an unstably stratified, magnetised plasma, which describes both a magnetically confined $Z$-pinch and a magnetically threaded atmosphere under gravity. We derive its equations for both systems from magnetohydrodynamics and, for the fusion system, also as a collisional limit of gyrokinetics with strong electron- or ion-temperature-gradient drive. The model has a single dimensionless parameter, $Λ$: for the atmosphere, the ratio of the Brunt-Väisälä frequency to the Alfvén frequency; for the $Z$-pinch, the normalised pressure gradient. At large $Λ$, energy is injected both into 2D interchange modes and directly into 3D fluctuations near the parallel outer scale, and is transferred to small scales via an Alfvénic turbulent cascade. The leading coherent channel for nonlocal energy transfer out of the 2D modes is a secondary Kelvin-Helmholtz-type instability that persists at finite parallel wavenumbers. Below a critical value of $Λ$, the dynamics collapse into a 2D, electrostatic state: zonal flows suppress turbulence in high-shear regions, while the pressure gradient flattens where the shear is weak, forming a \"staircase\" profile. Heat transport in this regime is highly sensitive to the form of the dissipation: Laplacian viscosity leads to predator-prey oscillations between turbulent bursts and zonal-flow suppression, while higher-order dissipation allows robust transport barriers to persist indefinitely. Finally, if the 2D motions are artificially suppressed (a simple model of line-tying), the system can undergo a subcritical transition to sustained turbulence, which we argue is enabled by fast magnetic reconnection. This state spontaneously breaks the symmetry of the Alfvén waves' propagation direction, giving rise to imbalanced Alfvénic turbulence; we develop a scaling theory for its heat flux.",
+  "authors": [
+    "William A. Clarke",
+    "Alexander A. Schekochihin",
+    "Toby Adkins",
+    "Plamen G. Ivanov",
+    "Michael A. Barnes",
+    "David N. Hosking",
+    "Jonathan Squire"
+  ],
+  "published": "2026-12-31T12:40:37Z",
+  "updated": "2026-12-31T12:40:37Z",
+  "categories": [
+    "physics.plasm-ph",
+    "astro-ph.SR",
+    "physics.flu-dyn"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

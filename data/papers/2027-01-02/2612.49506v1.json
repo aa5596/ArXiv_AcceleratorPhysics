@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.49506v1",
+  "url": "https://arxiv.org/abs/2612.49506v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.49506v1.pdf",
+  "title": "High Energy Resolution and Fast Timing Associated Particle Imaging with HPGe Detectors",
+  "abstract": "Deuterium-tritium associated particle imaging uses the nearly back-to-back emission of an $α$-particle and a 14.1-MeV neutron to tag the neutron's emission time and direction. Coincidence measurements of prompt $γ$-rays can then provide three-dimensional, spatially resolved elemental information. Conventional associated particle imaging systems use fast scintillators for $α$-particle and $γ$-ray detection, achieving time-of-flight resolutions of approximately 1 ns, but their $γ$-ray energy resolution limits the separation of closely spaced spectral lines in some applications. For example, LaBr$_3$(Ce) provides approximately 3% energy resolution at 662 keV, compared with approximately 0.3% for high-purity germanium. Cylindrical coaxial germanium detectors have traditionally offered poorer timing resolution, typically 4-10 ns after optimization with $^{60}$Co sources (1173 and 1332 keV) and 17 ns or more in reported associated particle imaging systems, limiting their use for background suppression and/or depth-resolved imaging. We demonstrate an associated particle imaging system incorporating a high-purity germanium detector with a timing resolution of 3.5 ns full width at half maximum at 1312 keV. This performance was obtained using digital constant-fraction discrimination with offline optimization of the timing parameters, supported by careful control of electronic noise. The result narrows the timing gap between germanium detectors and scintillators while retaining the substantially better energy resolution of germanium. Combining nanosecond-scale timing with high-resolution $γ$-ray spectroscopy could improve elemental identification and reduce spectral interference in applications including prompt $γ$-ray cross-section measurements, security screening, mineral assay, and planetary exploration.",
+  "authors": [
+    "Mauricio Ayllon Unzueta",
+    "Jon C. Batchelder",
+    "Emanuel V. Chimanski",
+    "Juan Cristhian Luque Gutierrez",
+    "John O. Goldsten",
+    "Arun Persaud",
+    "Jack T. Wilson",
+    "C. Joseph Henderson",
+    "Lee A. Bernstein",
+    "Julius Meyer",
+    "Patrick N. Peplowski"
+  ],
+  "published": "2026-12-31T00:19:27Z",
+  "updated": "2026-12-31T00:19:27Z",
+  "categories": [
+    "physics.ins-det",
+    "nucl-ex"
+  ],
+  "primary_category": "physics.ins-det"
+}

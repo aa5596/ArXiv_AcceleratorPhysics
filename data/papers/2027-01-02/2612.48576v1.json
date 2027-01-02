@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.48576v1",
+  "url": "https://arxiv.org/abs/2612.48576v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.48576v1.pdf",
+  "title": "Atmospheric neutrino constraints on scalar nonstandard interactions from eight years of IceCube DeepCore data",
+  "abstract": "Atmospheric neutrinos traversing Earth's varying matter density offer a distinctive opportunity to probe environment-dependent neutrino masses arising from scalar nonstandard interactions (SNSI). We present the first constraints on SNSI from IceCube DeepCore using eight years of publicly available atmospheric neutrino data. We search for SNSI-induced distortions in the energy and zenith angle distributions of 21,914 events, predominantly from muon neutrino charged-current interactions. We find no significant evidence for SNSI. Assuming normal mass ordering, a negligible lightest neutrino mass, and a scalar-induced mass correction proportional to the local electron number density, we obtain the individual constraints $-\\,0.081\\leqη_{μτ}\\leq0.008$, $-\\,0.181\\leqη_{μμ}\\leq0.023$, and $-\\,0.181\\leqη_{ττ}\\leq0.023$ at the 90% confidence level, varying one real SNSI parameter at a time with all others fixed to zero. These constraints are quoted at the reference Earth electron number density.",
+  "authors": [
+    "Anuj Kumar Upadhyay",
+    "J Krishnamoorthi",
+    "Anil Kumar",
+    "Sanjib Kumar Agarwalla"
+  ],
+  "published": "2026-12-30T14:53:14Z",
+  "updated": "2026-12-30T14:53:14Z",
+  "categories": [
+    "hep-ph",
+    "hep-ex",
+    "physics.ins-det"
+  ],
+  "primary_category": "hep-ph"
+}
